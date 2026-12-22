@@ -1,0 +1,18 @@
+{
+ "alamat": "https://satudata.jakarta.go.id/open-data/detail?kategori=dataset&page_url=jumlah-usaha-mikro-kecil-dan-menengah-umkm-binaan-pemerintah-provinsi-dki-jakarta",
+ "judul": "jakarta.go.id",
+ "teks": "Dinas Perindustrian, Perdagangan, Koperasi, Usaha Kecil dan Menengah\n\nLihat JSON\n\nUnduh Sekarang\n\nBagikan:\n\nJumlah Usaha Mikro, Kecil, dan Menengah (UMKM) Binaan Pemerintah Provinsi DKI Jakarta\n\nJumlah Peserta Jakarta Entrepreneur yang telah Memiliki Usaha\n\nKomponen:\n\nperiode_data : Penjelasan Periode Data 3 Bulan Sekali triwulan : periode yang menunjukkan data diambil per tiga bulan sekali wilayah : Kota/Kabupaten Administrasi lokasi Peserta Jakarta Entrepreneur jenis_usaha : Jenis usaha kecil dan menengah di DKI Jakarta jumlah_usaha : Jumlah usaha kecil dan menengah di DKI Jakarta Selengkapnya ...\n\nUrusan:\n\nPerdagangan\n\nTag:\n\nJumlah Usaha Kecil dan Menengah Jumlah Usaha Lapangan Usaha\n\nMetadata:\n\nMetadata Dibuat: 5 Februari 2025 Metadata Diperbarui: 20 November 2026 Sumber Data : Dinas Perindustrian, Perdagangan, Koperasi, Usaha Kecil dan Menengah Jadwal Pemutakhiran: 3 Bulan Sekali Klasifikasi Data: - Isian Klasifikasi: - Ukuran: Nilai Satuan: Rupiah Kontak: pusdatin.ppkukm@jakarta.go.id Sifat Data: Terbuka\n\nTabel Grafik Tabel Dinamis\n\nPERIODE_DATA\n\nTRIWULAN\n\nFilter\n\nWILAYAH\n\nFilter\n\nJENIS_USAHA\n\nFilter\n\nJUMLAH_USAHA\n\nNILAI_PENDAPATAN\n\n201903 1 Kab. Adm. Kep. Seribu Kuliner 863 841485000\n201903 1 Kab. Adm. Kep. Seribu Lainnya 285 241942000\n201903 1 Kab. Adm. Kep. Seribu Fashion 69 25750000\n201903 1 Kab. Adm. Kep. Seribu Craft 22 10300000\n201903 1 Kota Adm. Jakarta Barat Craft 526 N/A\n201903 1 Kota Adm. Jakarta Barat Kuliner 8289 237600005\n201903 1 Kota Adm. Jakarta Barat Lainnya 537 50800000\n201903 1 Kota Adm. Jakarta Barat Fashion 1236 2500000\n201903 1 Kota Adm. Jakarta Pusat Kuliner 9157 2911695500\n201903 1 Kota Adm. Jakarta Pusat Fashion 1152 257706600\n\nMenampilkan 1 sampai 10 dari 737 data\n\nTampilkan\n\n10 50 100 All\n\n1 2 3 4 5",
+ "diambil": "2026-12-05T09:02:11.000Z",
+ "jalur": "neon",
+ "tingkat": 1,
+ "sha256_teks": "4bacbc5b8709283addc1e5eac508081c39e702961715d77541ff7fd96404561e",
+ "kata": 257,
+ "format": "html",
+ "jalur_asal": "url_context",
+ "catatan": "Situs asli tidak dapat diunduh ulang dari komputer pengarsip; teks ini salinan url_context Gemini yang disimpan aplikasi, bukan salinan langsung.",
+ "sumber_daftar": [
+  "neon",
+  "cari",
+  "log"
+ ]
+}

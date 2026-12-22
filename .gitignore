@@ -1,0 +1,4 @@
+_kerja/
+node_modules/
+*.tmp
+.env*

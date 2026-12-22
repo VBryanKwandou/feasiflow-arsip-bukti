@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Arsip Bukti FeasiFlow AI</title>
+<meta name="description" content="Arsip publik laman dan data resmi yang dikutip agen FeasiFlow AI, lengkap dengan alamat sumber, tanggal unduh, dan hash SHA-256.">
+<link rel="stylesheet" href="gaya.css">
+</head>
+<body data-halaman="beranda">
+<header class="kepala">
+  <h1>Arsip Bukti FeasiFlow AI</h1>
+  <p>Arsip ini menyimpan salinan laman dan data resmi yang dipakai agen FeasiFlow AI saat menilai ide startup fintech lending. Setiap salinan dicatat bersama alamat sumber, tanggal unduh, dan hash SHA-256, sehingga angka yang dikutip agen dapat diperiksa ulang oleh siapa pun.</p>
+</header>
+
+<main>
+  <h2 id="mengapa">Mengapa arsip ini ada</h2>
+  <p>Agen FeasiFlow AI mengutip angka dari laman resmi, seperti statistik OJK, tabel BPS, peraturan, dan data pemerintah daerah. Aplikasi berjalan di server Vercel, dan beberapa situs resmi menolak alamat IP server: bps.go.id selalu menolak, ojk.go.id kadang menolak. Akibatnya laman bukti bisa gagal dibuka oleh aplikasi, walaupun laman itu terbuka biasa dari peramban di rumah.</p>
+  <p>Karena itu laman resmi diunduh dari komputer pengembang (alamat IP rumah) lalu disimpan di sini. Setiap salinan mencatat alamat aslinya, tanggal unduh, jalur pengambilan, dan hash SHA-256 dari teksnya. Penguji dapat membuka alamat asli untuk membandingkan isi, dan aplikasi dapat membaca salinan ini ketika situs asli menolak server.</p>
+  <p>Yang diarsipkan teks lengkapnya hanya sumber resmi: situs pemerintah dan regulator (*.go.id, termasuk ojk.go.id, bps.go.id, bi.go.id). Untuk jurnal ilmiah hanya metadata OpenAlex (berlisensi CC0) dan cuplikan abstrak. Berita, blog, dan situs perusahaan tidak diarsipkan teksnya; yang pernah dibaca agen hanya dicatat judul dan alamatnya.</p>
+
+  <h2 id="cari">Cari laman yang diarsipkan</h2>
+  <label for="kotak-cari">Kata kunci judul atau alamat</label>
+  <input type="search" id="kotak-cari" placeholder="contoh: statistik lpbbti, penduduk jawa barat, bps umkm" autocomplete="off">
+  <p id="info-cari" class="redup" aria-live="polite">Memuat indeks...</p>
+  <ol id="hasil-cari" class="hasil"></ol>
+
+  <h3 id="buka-alamat">Buka menurut alamat asli</h3>
+  <p>Tempel alamat laman yang dikutip agen. Kunci arsip dihitung di peramban ini dari alamat tersebut.</p>
+  <form id="form-alamat" class="baris-isian">
+    <label for="kotak-alamat" class="redup" style="position:absolute;left:-9999px">Alamat asli</label>
+    <input type="url" id="kotak-alamat" placeholder="https://ojk.go.id/..." required>
+    <button type="submit">Buka</button>
+  </form>
+  <p id="info-alamat" class="redup" aria-live="polite"></p>
+
+  <h2 id="sumber">Sumber dan jumlah rekaman</h2>
+  <p id="info-ringkasan" class="redup">Memuat ringkasan...</p>
+  <table id="tabel-sumber">
+    <thead><tr><th>Sumber</th><th>Berkas</th><th class="angka">Rekaman</th><th>Satuan</th></tr></thead>
+    <tbody></tbody>
+    <tfoot></tfoot>
+  </table>
+  <p>Berkas pendukung: <a href="data/ringkasan.json">data/ringkasan.json</a> (jumlah per sumber dan waktu penyusunan), <a href="data/gagal.json">data/gagal.json</a> (alamat resmi yang belum dapat diunduh), dan <a href="https://github.com/VBryanKwandou/feasiflow-arsip-bukti#readme">README</a> (asal data dan cara menghitung hash).</p>
+
+  <h3>Laman menurut jalur pengambilan</h3>
+  <table id="tabel-jalur">
+    <thead><tr><th>Jalur</th><th>Arti</th><th class="angka">Laman</th></tr></thead>
+    <tbody></tbody>
+  </table>
+
+  <h2 id="periksa">Cara memeriksa</h2>
+  <p>Setiap laman tersimpan sebagai <code>data/laman/&lt;KUNCI&gt;.json</code>. KUNCI adalah 20 karakter heksadesimal pertama dari SHA-256 alamat asli (sesudah spasi di awal dan akhir dibuang, dikodekan UTF-8). Nilai <code>sha256_teks</code> adalah SHA-256 dari isi kolom <code>teks</code>. Halaman tampilan setiap laman menghitung ulang hash itu di peramban dan menampilkan hasil pencocokannya.</p>
+  <pre class="kode">// Node.js
+const crypto = require("crypto");
+const kunci = crypto.createHash("sha256").update(alamat.trim(), "utf8").digest("hex").slice(0, 20);
+const cocok = crypto.createHash("sha256").update(laman.teks, "utf8").digest("hex") === laman.sha256_teks;</pre>
+  <p>Untuk dokumen PDF dan XLSX, kolom <code>sha256_berkas</code> berisi hash berkas asli. Unduh berkas dari alamat aslinya, hitung SHA-256-nya, lalu bandingkan.</p>
+</main>
+
+<footer class="kaki">
+  <p id="kaki-waktu">Arsip Bukti FeasiFlow AI.</p>
+  <p>Kode sumber dan riwayat perubahan: <a href="https://github.com/VBryanKwandou/feasiflow-arsip-bukti">github.com/VBryanKwandou/feasiflow-arsip-bukti</a>. Situs ini tidak memakai pelacak, iklan, atau berkas dari pihak luar.</p>
+</footer>
+<script src="situs.js"></script>
+</body>
+</html>

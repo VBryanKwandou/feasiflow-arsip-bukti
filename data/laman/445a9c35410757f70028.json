@@ -1,0 +1,14 @@
+{
+ "alamat": "https://opendata.bandung.go.id/dataset/jumlah-wirausaha-baru-berdasarkan-jenis-kelamin-di-kota-bandung",
+ "judul": "bandung.go.id",
+ "teks": "Jumlah Wirausaha Baru Berdasarkan Jenis Kelamin di Kota Bandung Dinas Pemuda dan Olahraga Ekonomi dan Keuangan 2022 - 2024 Tetap 28 Mei 2024 Ekonomi dan Keuangan 2022 - 2024 Tetap 28 Mei 2024 Bagikan: Excel CSV API Data\nDataset ini berisi data jumlah wirausaha baru berdasarkan jenis kelamin di Kota Bandung dari tahun 2022 s.d. 2024 .\nDataset terkait topik Ekonomi dan Keuangan ini dihasilkan oleh Dinas Pemuda dan Olahraga yang dikeluarkan dalam periode 1 tahun sekali .\nPenjelasan mengenai variabel di dalam dataset ini:\nkode_provinsi: menyatakan kode Provinsi Jawa Barat sesuai ketentuan BPS merujuk pada aturan Peraturan Badan Pusat Statistik Nomor 3 Tahun 2019 dengan tipe data numerik.\nnama_provinsi: menyatakan lingkup data berasal dari wilayah Provinsi Jawa Barat sesuai ketentuan BPS merujuk pada aturan Peraturan Badan Pusat Statistik Nomor 3 Tahun 2019 dengan tipe data teks.\nbps_kode_kabupaten_kota: menyatakan kode dari tiap-tiap kabupaten dan kota di Provinsi Jawa Barat sesuai ketentuan BPS merujuk pada aturan Peraturan Badan Pusat Statistik Nomor 3 Tahun 2019 dengan tipe data numerik.\nbps_nama_kabupaten_kota: menyatakan lingkup data berasal dari tiap-tiap kabupaten dan kota di Provinsi Jawa Barat sesuai penamaan BPS merujuk pada aturan Peraturan Badan Pusat Statistik Nomor 3 Tahun 2019 dengan tipe data teks.\njenis_kelamin : menyatakan jenis kelamin wirausaha baru dengan tipe data teks.\njumlah_wub : menyatakan jumlah wirausaha baru dengan tipe data numerik.\nsatuan : menyatakan satuan dari pengukuran jumlah wirausaha baru dalam orang dengan tipe data teks.\ntahun: menyatakan tahun produksi data dengan tipe data numerik.\nnama_provinsi | bps_nama_kabupaten_kota | jenis_kelamin | jumlah_wub | satuan | tahun\nFilter | Filter | Filter | Filter | Filter\nJAWA BARAT | KOTA BANDUNG | LAKI-LAKI | 208 | ORANG | 2022\nJAWA BARAT | KOTA BANDUNG | PEREMPUAN | 186 | ORANG | 2022\nJAWA BARAT | KOTA BANDUNG | LAKI-LAKI | 297 | ORANG | 2023\nJAWA BARAT | KOTA BANDUNG | PEREMPUAN | 278 | ORANG | 2023\nJAWA BARAT | KOTA BANDUNG | LAKI-LAKI | 237 | ORANG | 2024\nJAWA BARAT | KOTA BANDUNG | PEREMPUAN | 179 | ORANG | 2024",
+ "diambil": "2026-12-22T14:57:53.623Z",
+ "jalur": "playwright-lokal",
+ "tingkat": 1,
+ "sha256_teks": "50ff555ff35559372ad8fe2c3894cc96798a0710fc7aeb17b58bf1d47d30e57b",
+ "kata": 342,
+ "format": "html",
+ "sumber_daftar": [
+  "cari"
+ ]
+}

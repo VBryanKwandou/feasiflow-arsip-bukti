@@ -1,0 +1,14 @@
+{
+ "alamat": "https://data.go.id/dataset/dataset/proyeksi-jumlah-usaha-mikro-kecil-menengah-umkm-berdasarkan-kategori-usaha-di-jawa-barat",
+ "judul": "data.go.id",
+ "teks": "2daae210-50ee-48e2-b7bb-b0ebf037eb11\nINFORMASI: Data berikut ini masih dalam proses pemenuhan Prinsip SDI.\nProyeksi Jumlah Usaha Mikro Kecil Menengah (UMKM) Berdasarkan Kategori Usaha di Jawa Barat\nDataset ini berisi data proyeksi jumlah usaha mikro kecil menengah (umkm) berdasarkan kategori usaha di Provinsi Jawa Barat dari tahun 2016 s.d. 2023. Dataset terkait topik Ekonomi ini dihasilkan oleh Dinas Koperasi dan Usaha Kecil yang dikeluarkan dalam periode 1 tahun sekali. Penjelasan mengenai variabel di dalam dataset ini: kode_provinsi: menyatakan kode Provinsi Jawa Barat sesuai ketentuan BPS merujuk pada aturan Peraturan Badan Pusat Statistik Nomor 3 Tahun 2019 dengan tipe data numerik. nama_provinsi: menyatakan lingkup data berasal dari wilayah Provinsi Jawa Barat sesuai ketentuan BPS merujuk pada aturan Peraturan Badan Pusat Statistik Nomor 3 Tahun 2019 dengan tipe data teks. kategori_usaha: menyatakan kategori usaha umkm dengan tipe data teks. aksesoris: menyatakan umkm bergerak dalam usaha aksesoris. batik: menyatakan umkm bergerak dalam usaha batik. bordir: menyatakan umkm bergerak dalam usaha bordir. craft: menyatakan umkm bergerak dalam usaha craft. fashion: menyatakan umkm bergerak dalam usaha fashion. konveksi: menyatakan umkm bergerak dalam usaha konveksi. kuliner: menyatakan umkm bergerak dalam usaha kuliner. makanan: menyatakan umkm bergerak dalam usaha makanan. minuman: menyatakan umkm bergerak dalam usaha minuman. jasa/lainnya: menyatakan umkm bergerak dalam usaha jasa/lainnya. proyeksi_jumlah_umkm: menyatakan proyeksi jumlah usaha mikro kecil menengah (umkm) dengan tipe data numerik. satuan: menyatakan satuan dari pengukuran jumlah usaha mikro kecil menengah (umkm) dalam unit dengan tipe data teks. tahun: menyatakan tahun produksi data dengan tipe data numerik.\nProyeksi Jumlah Usaha Mikro Kecil Menengah (UMKM) Berdasarkan Kategori Usaha di ...\nProyeksi Jumlah Usaha Mikro Kecil Menengah (UMKM) Berdasarkan Kategori Usaha di ...\nProyeksi Jumlah Usaha Mikro Kecil Menengah (UMKM) Berdasarkan Kategori Usaha di ...",
+ "diambil": "2026-12-22T14:46:40.367Z",
+ "jalur": "http",
+ "tingkat": 1,
+ "sha256_teks": "89fca6d17eeeebc7484f288b21a8126e1f8b4f522761d95f41a42a3691306b30",
+ "kata": 279,
+ "format": "html",
+ "sumber_daftar": [
+  "cari"
+ ]
+}

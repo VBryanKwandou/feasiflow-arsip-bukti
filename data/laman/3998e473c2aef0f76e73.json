@@ -1,0 +1,14 @@
+{
+ "alamat": "https://pasada.sumutprov.go.id/data/42",
+ "judul": "sumutprov.go.id",
+ "teks": "Jumlah Penduduk Menurut Kabupaten Kota di Sumatera Utara Tahun 2018 - Semester 2\nJumlah Penduduk Menurut Kabupaten Kota di Sumatera Utara Tahun 2018 - Semester 2\nnomor | kode_wilayah_dagri | nama_wilayah | Jumlah_2018_2\n1 | 12.01 | Kab. Tapanuli Tegah | 362.001\n2 | 12.02 | Kab. Tapanuli Utara | 315.947\n3 | 12.03 | Kab. Tapanuli Selatan | 310.274\n4 | 12.04 | Kab. Nias | 153.417\n5 | 12.05 | Kab. Langkat | 1.043.249\nJudul Data | Jumlah Penduduk Menurut Kabupaten Kota di Sumatera Utara Tahun 2018 - Semester 2\nDeskripsi | Jumlah Penduduk Menurut Kabupaten Kota di Sumatera Utara Tahun 2018 - Semester 2\nData Rilis | 2025-08-27T10:24:17+07:00\nData Submit | 2025-07-09T04:00:19+07:00\nPeriode Pengumpulan | Semesteran\nData Prioritas | Bukan Prioritas\nProdusen Data | Dinas Pemberdayaan Masyarakat dan Desa, Kependudukan dan Catatan Sipil Provinsi Sumatera Utara\nSektor | Perlindungan Sosial dan Kesehatan",
+ "diambil": "2026-12-22T14:57:02.839Z",
+ "jalur": "playwright-lokal",
+ "tingkat": 1,
+ "sha256_teks": "7f497c9dcbd4de051a7b4d724b7f7f0c0c279f225b4f0b4086f0ebdc4c093df9",
+ "kata": 145,
+ "format": "html",
+ "sumber_daftar": [
+  "cari"
+ ]
+}

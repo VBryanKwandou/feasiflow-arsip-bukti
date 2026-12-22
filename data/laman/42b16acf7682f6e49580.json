@@ -1,0 +1,17 @@
+{
+ "alamat": "https://satudata.kemendag.go.id/data-informasi/perdagangan-dalam-negeri/pasar",
+ "judul": "kemendag.go.id",
+ "teks": "Pasar Berdasarkan Provinsi Tahun 2024 Pasar Berdasarkan Provinsi Tahun 2024 Informasi pasar berdasarkan provinsi di seluruh Indonesia, memberikan gambaran tentang distribusi dan aktivitas perdagangan. Provinsi: Data Navigator Produk Domestik Bruto\nNama | Kota/Kabupaten | Pengelola | Alamat | Kecamatan | Kelurahan/Desa\nSumber : Badan Pusat Statistik (Kegiatan Updating Direktori Pasar 2024 (UDP-24)), diolah Pusat Data dan Sistem Informasi Kementerian Perdagangan\nPasar: lembaga ekonomi tempat bertemunya pembeli dan penjual, baik secara langsung maupun tidak langsung, untuk melakukan transaksi perdagangan. (UU No 7 tahun 2014 tentang Perdagangan)\nPasar Rakyat: tempat usaha yang ditata, dibangun, dan dikelola oleh pemerintah, pemerintah daerah, swasta, badan usaha milik negara, dan/atau badan usaha milik daerah, dapat berupa toko/kios, los, dan tenda yang dimiliki/dikelola oleh pedagang kecil dan menengah, swadaya masyarakat, atau koperasi serta UMKM dengan proses jual beli Barang melalui tawar menawar. (Permendag Nomor 21 Tahun 2021 tentang Pedoman Pembangunan dan Pengelolaan Sarana Perdagangan)\nNA: Not Available atau tidak ada informasi\nPasar yang didata adalah seluruh pasar rakyat yang berada di 514 kabupaten/kota di 38 provinsi di Indonesia. Kegiatan Updating Direktori Pasar (UDP) 2024 mencakup unit pasar rakyat yang memiliki bangunan permanen atau semi permanen, sesuai dengan Peraturan Menteri Perdagangan (Permendag) Nomor 21 Tahun 2021 tentang Pedoman pembangunan dan Pengelolaan Sarana Perdagangan. Unit penelitian dalam survei ini adalah pengelola pasar.\nDaftar pasar yang digunakan dalam kegiatan ini adalah Direktori Pasar tahun 2020 yang telah dilakukan matching dengan infrastruktur hasil Podes 2021 dan hasil kegiatan identifikasi keberadaan pasar rakyat oleh BPS Provinsi dan BPS Kabupaten/Kota.\nUntuk mengajukan pertanyaan atau membutuhkan bantuan, anda dapat mengunjungi Help Center HERO pada tautan dibawah ini.\nDalam rangka evaluasi dan meningkatkan kinerja pelayanan data, Silahkan untuk mengisi survey kami. Terimakasih",
+ "diambil": "2026-12-05T12:56:26.000Z",
+ "jalur": "neon",
+ "tingkat": 1,
+ "sha256_teks": "3fd3456cee1c2a4bf102cb6fa63820add9695cc3cf8ff0749eb18851377f4cd5",
+ "kata": 277,
+ "format": "html",
+ "jalur_asal": "http",
+ "sumber_daftar": [
+  "neon",
+  "cari",
+  "log"
+ ]
+}

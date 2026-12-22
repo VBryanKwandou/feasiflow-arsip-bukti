@@ -1,0 +1,17 @@
+{
+ "alamat": "https://satudata.jakarta.go.id/open-data/detail?kategori=dataset&page_url=jumlah-usaha-mikro-kecil-dan-menengah-umkm-berdasarkan-sektor-usaha-tenaga-kerja-aset-omzet-dan-skala-usaha",
+ "judul": "jakarta.go.id",
+ "teks": "Jumlah Usaha Mikro, Kecil, dan Menengah (UMKM) Berdasarkan Sektor Usaha, Tenaga Kerja, Aset, Omzet, dan Skala Usaha\nDinas Perindustrian, Perdagangan, Koperasi, Usaha Kecil dan Menengah\nFormat: CSV / XLSX � 5 baris\nJumlah Usaha Mikro, Kecil, dan Menengah (UMKM) Berdasarkan Sektor Usaha, Tenaga Kerja, Aset, Omzet, dan Skala Usaha\nJumlah UMKM Peserta Jakpreneur berdasarkan Skala Usaha, sektor usaha, tenaga kerja, aset-omzet, dan Skala Usaha Hasil Pendataan Lengkap Koperasi Usaha Mikro Kecil dan Menengah\nperiode_data : Periode data 1 tahun sekali\nskala_usaha : Skala Usaha UMKM (Mikro, Kecil, Menengah)\nsektor_usaha : Kategori Usaha UMKM (Kuliner, Fesyen, Craft, Lainnya)\njumlah_usaha : Jumlah profil usaha yang dimiliki peserta Jakpreneur (Jumlah UMKM)\njumlah_tenaga_kerja : Jumlah tenaga kerja yang bekerja pada UMKM\nMetadata Dibuat: 4 Mei 2026\nMetadata Diperbarui: 18 Mei 2026\nFiledata Diperbarui: 4 Mei 2026\nSumber Data : Dinas Perindustrian, Perdagangan, Koperasi, Usaha Kecil dan Menengah\nJadwal Pemutakhiran: 1 Tahun Sekali\nKlasifikasi Data: Penyajian\nIsian Klasifikasi: [K02323] Wilayah;\nKontak: pusdatin.ppkukm@jakarta.go.id\nPERIODE_DATA Filter | SKALA_USAHA Filter | SEKTOR_USAHA Filter | JUMLAH_USAHA Filter | JUMLAH_TENAGA_KERJA Filter | JUMLAH_OMZET Filter | JUMLAH_ASET Filter\nPilih pengaturan grafik dan klik \"Pratinjau\" untuk menampilkan grafik\nPreview peta dari Jakarta Satu SDI\nJumlah Usaha Mikro, Kecil, dan Menengah (UMKM) Berdasarkan Sektor Usaha, Tenaga Kerja, Aset, Omzet, dan Skala Usaha\nGunakan endpoint ini untuk mengakses data dataset secara programmatic.\nJumlah Usaha Mikro, Kecil, dan Menengah (UMKM) Berdasarkan Sektor Usaha, Tenaga Kerja, Aset, Omzet, dan Skala Usaha\nBidang Data dan Statistik Jl. Medan Merdeka Selatan Jakarta Pusat\nHelp Desk : 0813 4000 3614\nEmail : data.statistik@jakarta.go.id\nKunjungan Minggu Ini: 3.691 Total Kunjungan: 321.792\nCopyright © 2026 Dinas Komunikasi, Informatika dan Statistik Provinsi DKI Jakarta. All Right Reserved",
+ "diambil": "2026-12-22T14:53:03.340Z",
+ "jalur": "playwright-lokal",
+ "tingkat": 1,
+ "sha256_teks": "bc7afc858a83b886859d8353d42a77f966c388dbf57ac8faf1dc21d31dbe2aa7",
+ "kata": 275,
+ "format": "html",
+ "catatan": "Simpanan aplikasi untuk laman ini berasal dari url_context Gemini (salinan model); arsip memakai salinan langsung dari situs asli.",
+ "sumber_daftar": [
+  "neon",
+  "cari",
+  "log"
+ ]
+}

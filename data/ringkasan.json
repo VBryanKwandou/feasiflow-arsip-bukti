@@ -1,0 +1,175 @@
+{
+ "judul": "Arsip Bukti FeasiFlow AI",
+ "dibuat": "2026-12-22T15:03:17.615Z",
+ "total_rekaman": 2928,
+ "berkas": [
+  {
+   "berkas": "data/indeks.json dan data/laman/",
+   "sumber": "Laman dan dokumen resmi (teks lengkap)",
+   "rekaman": 456,
+   "satuan": "laman"
+  },
+  {
+   "berkas": "data/pojk40-pasal.json",
+   "sumber": "POJK 40/2024 (OJK)",
+   "rekaman": 237,
+   "satuan": "pasal"
+  },
+  {
+   "berkas": "data/statistik-lpbbti.json",
+   "sumber": "Statistik LPBBTI OJK Des 2021 sampai Des 2025",
+   "rekaman": 518,
+   "satuan": "nilai per wilayah, ukuran, dan tahun"
+  },
+  {
+   "berkas": "data/twp90-provinsi.json",
+   "sumber": "TWP90 per provinsi, Statistik LPBBTI Des 2025 Tabel 9",
+   "rekaman": 41,
+   "satuan": "wilayah"
+  },
+  {
+   "berkas": "data/direktori-ojk.json",
+   "sumber": "Direktori LPBBTI berizin OJK, Maret 2026",
+   "rekaman": 95,
+   "satuan": "penyelenggara"
+  },
+  {
+   "berkas": "data/jurnal.json",
+   "sumber": "Jurnal ilmiah OpenAlex (metadata)",
+   "rekaman": 1504,
+   "satuan": "artikel"
+  },
+  {
+   "berkas": "data/rujukan-nonresmi.json",
+   "sumber": "Rujukan non-resmi yang dibaca agen (judul dan alamat saja)",
+   "rekaman": 77,
+   "satuan": "alamat"
+  }
+ ],
+ "laman": {
+  "jumlah": 456,
+  "per_jalur": {
+   "beku": 55,
+   "neon": 29,
+   "http": 330,
+   "playwright-lokal": 42
+  },
+  "per_tingkat": {
+   "1": 456
+  },
+  "per_format": {
+   "pdf": 49,
+   "html": 403,
+   "xlsx": 4
+  },
+  "per_daftar_sumber": {
+   "beku": 55,
+   "neon": 89,
+   "cari": 436,
+   "log": 140
+  },
+  "host_terbanyak": [
+   {
+    "host": "ojk.go.id",
+    "jumlah": 105
+   },
+   {
+    "host": "bps.go.id",
+    "jumlah": 65
+   },
+   {
+    "host": "jakarta.bps.go.id",
+    "jumlah": 23
+   },
+   {
+    "host": "ntt.bps.go.id",
+    "jumlah": 14
+   },
+   {
+    "host": "sulsel.bps.go.id",
+    "jumlah": 14
+   },
+   {
+    "host": "jabar.bps.go.id",
+    "jumlah": 11
+   },
+   {
+    "host": "jateng.bps.go.id",
+    "jumlah": 11
+   },
+   {
+    "host": "data.go.id",
+    "jumlah": 9
+   },
+   {
+    "host": "satudata.pertanian.go.id",
+    "jumlah": 8
+   },
+   {
+    "host": "yogyakarta.bps.go.id",
+    "jumlah": 8
+   },
+   {
+    "host": "sulut.bps.go.id",
+    "jumlah": 8
+   },
+   {
+    "host": "satudata.jakarta.go.id",
+    "jumlah": 6
+   },
+   {
+    "host": "bappebti.go.id",
+    "jumlah": 6
+   },
+   {
+    "host": "tasikmalayakota.bps.go.id",
+    "jumlah": 6
+   },
+   {
+    "host": "ntb.bps.go.id",
+    "jumlah": 6
+   },
+   {
+    "host": "bi.go.id",
+    "jumlah": 5
+   },
+   {
+    "host": "satudata.kemnaker.go.id",
+    "jumlah": 5
+   },
+   {
+    "host": "data.jatengprov.go.id",
+    "jumlah": 5
+   },
+   {
+    "host": "kaltim.bps.go.id",
+    "jumlah": 5
+   },
+   {
+    "host": "umkm.go.id",
+    "jumlah": 4
+   },
+   {
+    "host": "ekon.go.id",
+    "jumlah": 4
+   },
+   {
+    "host": "peraturan.bpk.go.id",
+    "jumlah": 4
+   },
+   {
+    "host": "sumut.bps.go.id",
+    "jumlah": 4
+   },
+   {
+    "host": "jatim.bps.go.id",
+    "jumlah": 3
+   },
+   {
+    "host": "komdigi.go.id",
+    "jumlah": 3
+   }
+  ],
+  "belum_terarsip": 88
+ }
+}

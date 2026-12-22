@@ -1,0 +1,14 @@
+{
+ "alamat": "https://data.bkpm.go.id/dataset-detail/jumlah-umkm-yang-memiliki-izin-usaha-nib-tahun-2025",
+ "judul": "bkpm.go.id",
+ "teks": "Kembali Terbuka Jumlah UMKM yang Memiliki Izin Usaha NIB Tahun 2025 Jumlah UMKM yang telah memiliki Nomor Induk Berusaha (NIB) melalui sistem perizinan berusaha yang terintegrasi secara elektronik (OSS). NIB merupakan bentuk legalitas formal dari pelaku usaha. Penjelasan mengenai variabel di dalam dataset ini: Skala Usaha : Skala Usaha berdasarkan ketentuan yang berlaku\nProvinsi : Provinsi dari lokasi Pelaku Usaha\nKabupaten Kota : Kabupaten/Kota dari lokasi Pelaku Usaha\nJumlah NIB : Jumlah Pelaku Usaha yang memiliki NIB (Data tarikan per 5 Februari 2026)\nTipe Data : Upload File (CSV)\nTipe Data : Upload File (JSON)\nNama Konten | Jumlah UMKM yang Memiliki Izin Usaha NIB Tahun 2025\nDeskripsi Konten | Jumlah UMKM yang telah memiliki Nomor Induk Berusaha (NIB) melalui sistem perizinan berusaha yang terintegrasi secara elektronik (OSS). NIB merupakan bentuk legalitas formal dari pelaku usaha.\nKategori Konten | Data Prioritas\nPengguna | Direktorat Data dan Informasi\nPemilik Data | Direktorat Data Dan Informasi\nFrekuensi Update Konten | Triwulanan\nFrekuensi Pengumpulan | Triwulanan\nAlat Dan Metode Pengumpulan | -\nPublisher | Direktorat Data Dan Informasi\nRelease Date | 29 Mei 2026\nIdentifier | Jumlah-umkm-yang-memiliki-izin-usaha-nib-tahun-2025\nPublic Access Level | Terbuka\nBagaimana Kualitas Layanan Kami?",
+ "diambil": "2026-12-22T14:49:47.622Z",
+ "jalur": "http",
+ "tingkat": 1,
+ "sha256_teks": "d04dc6082d37bf7708245eb7aca966bba2e225a973c96865055d5dd1d29b07bd",
+ "kata": 193,
+ "format": "html",
+ "sumber_daftar": [
+  "cari"
+ ]
+}

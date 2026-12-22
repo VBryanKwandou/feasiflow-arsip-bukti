@@ -1,0 +1,14 @@
+{
+ "alamat": "https://opendata.jatimprov.go.id/dataset/jumlah-umkm",
+ "judul": "jatimprov.go.id",
+ "teks": "Selasa, 22 Desember 2026 | 22:56 WITA Selamat Datang di Portal Open Data Jawa Timur data.jatimprov.go.id Jumlah UMKM Ekonomi 16 Januari 2026 Tetap Perhitungan PDRB Data\nNO | PERIODE UPDATE | AKSI\n1 | TAHUN 2025 | Detail Excel CSV API\nDataset ini berisi data Jumlah UMKM dari tahun s.d. .\nDataset terkait topik Ekonomi ini dihasilkan oleh Dinas Koperasi, Usaha Kecil dan Menengah Provinsi Jawa Timur yang dikeluarkan dalam periode Tahunan.\nPenjelasan mengenai variabel di dalam dataset ini:\nid : menyatakan nomor urut dari baris data.\nkode_provinsi : menyatakan kode Provinsi Jawa Timur sesuai ketentuan Kemendagri dan BPS merujuk pada aturan Kemendagri merujuk pada aturan Keputusan Menteri Dalam Negeri Nomor 100.1.1- 6117 Tahun 2022 dan Peraturan Badan Pusat Statistik Nomor 3 Tahun 2019 dengan tipe data numerik.\nnama_provinsi : menyatakan lingkup data berasal dari wilayah Provinsi Jawa Timur sesuai ketentuan Kemendagri dan BPS merujuk pada aturan Kemendagri merujuk pada aturan Keputusan Menteri Dalam Negeri Nomor 100.1.1- 6117 Tahun 2022 dan Peraturan Badan Pusat Statistik Nomor 3 Tahun 2019 dengan tipe data teks.\nperiode_update : menyatakan jadwal pengumpulan data yang telah ditetapkan pada Forum Satu Data Jawa Timur, dengan format berikut : - Periode Tahun : YYYY (contoh 2025) - Periode Bulan : YYYY-MM (contoh 2025-06 untuk data periode bulan Juni Tahun 2025) - Periode Triwulan 1,2,3,4 : YYYY-Q1,YYYY-Q2,YYYY-Q3,YYYY-Q4 (contoh 2025-Q4 untuk data periode Triwulan 4 Tahun 2025) - Periode Caturwulan 1,2,3 : YYYY-C1,YYYY-C2,YYYY-C3 (contoh 2025-C3 untuk data periode Caturwulan 3 Tahun 2025) - Periode Semester 1,2 : YYYY-S1,YYYY-S2 (contoh 2025-S1 untuk data periode Semester 1 Tahun 2025) - Periode Harian : YYYY-MM-DD (contoh 2025-08-25)\nJumlah UMKM : menyatakan jumlah total UMKM di jawa timur dengan satuan unit usaha\nsatuan : menyatakan satuan dari pengukuran jumlah umkm",
+ "diambil": "2026-12-22T14:56:14.536Z",
+ "jalur": "playwright-lokal",
+ "tingkat": 1,
+ "sha256_teks": "d9d4cf9d37a88f9c8947ff0673333cb4618273224365f1c72071d296dd00cd49",
+ "kata": 287,
+ "format": "html",
+ "sumber_daftar": [
+  "cari"
+ ]
+}

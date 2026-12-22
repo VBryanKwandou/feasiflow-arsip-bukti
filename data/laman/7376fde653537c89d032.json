@@ -1,0 +1,17 @@
+{
+ "alamat": "https://satudata.pertanian.go.id/assets/docs/publikasi/Statistik_SDM_Pertanian_dan_Kelembagaan_Petani_2024.pdf",
+ "judul": "pertanian.go.id",
+ "teks": "Sorry, you have been blocked\nYou are unable to access pertanian.go.id\nThis website is using a security service to protect itself from online attacks. The action you just performed triggered the security solution. There are several actions that could trigger this block including submitting a certain word or phrase, a SQL command or malformed data.\nWhat can I do to resolve this?\nYou can email the site owner to let them know you were blocked. Please include what you were doing when this page came up and the Cloudflare Ray ID found at the bottom of this page.\nCloudflare Ray ID: a657b1e12d8cff8a • Your IP: 47.129.52.70 • Performance & security by Cloudflare",
+ "diambil": "2026-12-06T02:00:04.000Z",
+ "jalur": "neon",
+ "tingkat": 1,
+ "sha256_teks": "03ce23bb11ef73bedb26dc5e68986f54fb45bf559c4c970a3563f2ccaa6243a0",
+ "kata": 112,
+ "format": "pdf",
+ "jalur_asal": "playwright",
+ "sumber_daftar": [
+  "neon",
+  "cari",
+  "log"
+ ]
+}

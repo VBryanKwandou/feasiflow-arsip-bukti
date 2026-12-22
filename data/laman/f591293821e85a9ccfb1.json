@@ -1,0 +1,14 @@
+{
+ "alamat": "https://satudata.jakarta.go.id/open-data/detail?kategori=dataset&page_url=proporsi-jumlah-usaha-kecil-dan-menengah-hasil-pendataan-lengkap-koperasi",
+ "judul": "jakarta.go.id",
+ "teks": "Proporsi Jumlah Usaha Kecil dan Menengah Hasil Pendataan Lengkap Koperasi | Satu Data Jakarta Home /\nProporsi Jumlah Usaha Kecil dan Menengah Hasil Pendataan Lengkap Koperasi\nDinas Perindustrian, Perdagangan, Koperasi, Usaha Kecil dan Menengah\nFormat: CSV / XLSX � 6 baris\nProporsi Jumlah Usaha Kecil dan Menengah Hasil Pendataan Lengkap Koperasi\nProporsi Jumlah Usaha Kecil dan Menengah Peserta Jakarta Entrepreneur terhadap Jumlah Usaha Mikro, Kecil dan Menengah yang ada pada Sistem Jakarta Entrepreneur\nperiode_data : Penjelasan Periode Data\nwilayah : Kota/Kabupaten Administrasi di Provinsi DKI Jakarta\njumlah_usaha_kecil_menengah : jumlah usaha kecil dan menengah pada sistem jakpreneur\njumlah_umkm : jumlah usaha mikro kecil dan menengah pada sistem jakpreneur\nproporsi : presentase proporsi jumlah usaha kecil dan menengah pada sistem jakpreneur terhadap jumlah usaha mikro kecil dan menengah pada sistem jakpreneur\nMetadata Dibuat: 3 Februari 2026\nMetadata Diperbarui: 20 Februari 2026\nFiledata Diperbarui: 20 Februari 2026\nSumber Data : Dinas Perindustrian, Perdagangan, Koperasi, Usaha Kecil dan Menengah\nJadwal Pemutakhiran: 1 Tahun Sekali\nIsian Klasifikasi: [32010026] Wilayah;\nKontak: pusdatin.ppkukm@jakarta.go.id\nPERIODE_DATA Filter | WILAYAH Filter | JUMLAH_USAHA_KECIL_MENENGAH Filter | JUMLAH_UMKM Filter | PROPORSI Filter\nPilih pengaturan grafik dan klik \"Pratinjau\" untuk menampilkan grafik\nPreview peta dari Jakarta Satu SDI\nProporsi Jumlah Usaha Kecil dan Menengah Hasil Pendataan Lengkap Koperasi\nGunakan endpoint ini untuk mengakses data dataset secara programmatic.\nProporsi Jumlah Usaha Kecil dan Menengah Hasil Pendataan Lengkap Koperasi\nBidang Data dan Statistik Jl. Medan Merdeka Selatan Jakarta Pusat\nHelp Desk : 0813 4000 3614\nEmail : data.statistik@jakarta.go.id\nKunjungan Minggu Ini: 3.691 Total Kunjungan: 321.792\nCopyright © 2026 Dinas Komunikasi, Informatika dan Statistik Provinsi DKI Jakarta. All Right Reserved",
+ "diambil": "2026-12-22T15:00:32.361Z",
+ "jalur": "playwright-lokal",
+ "tingkat": 1,
+ "sha256_teks": "f973693a350ac92648988704d0eeadf23e5531666ef288536cf8135603802032",
+ "kata": 264,
+ "format": "html",
+ "sumber_daftar": [
+  "cari"
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "alamat": "https://opendata.jatimprov.go.id/dataset/jumlah-umkm?periode_update=38862&periode_label=2025",
+ "judul": "jatimprov.go.id",
+ "teks": "Sabtu, 19 Desember 2026 | 18:51 WITA Selamat Datang di Portal Open Data Jawa Timur data.jatimprov.go.id Jumlah UMKM Ekonomi 16 Januari 2026 Tetap Data\nnama_provinsi | jumlah_umkm | periode_update | satuan | tahun\nFilter | Filter 1 Filter | Filter | Filter\nJAWA TIMUR | 2581251 | 2025 | UNIT USAHA | 2025\nDataset ini berisi data Jumlah UMKM dari tahun s.d. .\nDataset terkait topik Ekonomi ini dihasilkan oleh Dinas Koperasi, Usaha Kecil dan Menengah Provinsi Jawa Timur yang dikeluarkan dalam periode Tahunan.\nPenjelasan mengenai variabel di dalam dataset ini:\nid : menyatakan nomor urut dari baris data.\nkode_provinsi : menyatakan kode Provinsi Jawa Timur sesuai ketentuan Kemendagri dan BPS merujuk pada aturan Kemendagri merujuk pada aturan Keputusan Menteri Dalam Negeri Nomor 100.1.1- 6117 Tahun 2022 dan Peraturan Badan Pusat Statistik Nomor 3 Tahun 2019 dengan tipe data numerik.\nnama_provinsi : menyatakan lingkup data berasal dari wilayah Provinsi Jawa Timur sesuai ketentuan Kemendagri dan BPS merujuk pada aturan Kemendagri merujuk pada aturan Keputusan Menteri Dalam Negeri Nomor 100.1.1- 6117 Tahun 2022 dan Peraturan Badan Pusat Statistik Nomor 3 Tahun 2019 dengan tipe data teks.\nperiode_update : menyatakan jadwal pengumpulan data yang telah ditetapkan pada Forum Satu Data Jawa Timur, dengan format berikut : - Periode Tahun : YYYY (contoh 2025) - Periode Bulan : YYYY-MM (contoh 2025-06 untuk data periode bulan Juni Tahun 2025) - Periode Triwulan 1,2,3,4 : YYYY-Q1,YYYY-Q2,YYYY-Q3,YYYY-Q4 (contoh 2025-Q4 untuk data periode Triwulan 4 Tahun 2025) - Periode Caturwulan 1,2,3 : YYYY-C1,YYYY-C2,YYYY-C3 (contoh 2025-C3 untuk data periode Caturwulan 3 Tahun 2025) - Periode Semester 1,2 : YYYY-S1,YYYY-S2 (contoh 2025-S1 untuk data periode Semester 1 Tahun 2025) - Periode Harian : YYYY-MM-DD (contoh 2025-08-25)\nJumlah UMKM : menyatakan jumlah total UMKM di jawa timur dengan satuan unit usaha\nsatuan : menyatakan satuan dari pengukuran jumlah umkm",
+ "diambil": "2026-12-19T10:54:42.667Z",
+ "jalur": "beku",
+ "tingkat": 1,
+ "sha256_teks": "eb5d572f109010d2a86c85d02dc643b04f14a091dabdfcc2f547bc47811efedb",
+ "kata": 299,
+ "format": "html",
+ "jalur_asal": "playwright",
+ "sumber_daftar": [
+  "beku",
+  "neon",
+  "cari",
+  "log"
+ ]
+}

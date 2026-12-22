@@ -1,0 +1,14 @@
+{
+ "alamat": "https://opendata.sulutprov.go.id/dataset/data-jumlah-kapal-nelayan-per-pelabuhan-2023-id_71lcj",
+ "judul": "sulutprov.go.id",
+ "teks": "Data Jumlah Kapal Nelayan per pelabuhan - Tahun 2023\nDataset Data Jumlah Kapal Nelayan per pelabuhan untuk tahun 2023\nSumber: Dinas Kelautan dan Perikanan Daerah Provinsi Sulawesi Utara\nData Jumlah Kapal Nelayan per pelabuhan - Tahun 2023 CSV Dataset dalam format CSV Explore More information\nLast Updated | Juli 12, 2026, 18:16 (UTC)\nDibuat | Oktober 28, 2025, 10:25 (UTC)\nnama_daerah | PROVINSI SULAWESI UTARA\nsource_id | id_71lcj6sswmck5pg3y\nsource_system | portal_satu_data_sulut\nsumber_data | Dinas Kelautan dan Perikanan Daerah Provinsi Sulawesi Utara",
+ "diambil": "2026-12-22T14:46:06.198Z",
+ "jalur": "http",
+ "tingkat": 1,
+ "sha256_teks": "3d067fdda2447d521254334971b82690cc33ab0d52eafdb94c31e034c80f27ac",
+ "kata": 81,
+ "format": "html",
+ "sumber_daftar": [
+  "cari"
+ ]
+}

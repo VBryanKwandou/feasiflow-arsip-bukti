@@ -1,0 +1,1257 @@
+{
+ "dibuat": "2026-12-22T15:03:17.615Z",
+ "keterangan": "Alamat resmi yang belum dapat diarsipkan (teks kurang dari 80 kata setelah HTTP dan Chrome lokal, atau galat jaringan).",
+ "jumlah": 88,
+ "alamat": [
+  {
+   "alamat": "https://bappebti.go.id/resources/docs/pojok_media_2024_05_28_7ah3dvse.pdf",
+   "judul": "bappebti.go.id",
+   "tingkat": 1,
+   "sumber": [
+    "cari"
+   ],
+   "kata_terbaik": 76,
+   "galat": "Invalid PDF structure.",
+   "jalur_dicoba": [
+    "http",
+    "playwright-lokal"
+   ]
+  },
+  {
+   "alamat": "https://data.go.id/dataset/dataset/banyaknya-pencari-kerja-yang-terdaftar-menurut-tingkat-pendidikan-status-dan-jenis-kelamin-2015",
+   "judul": "data.go.id",
+   "tingkat": 1,
+   "sumber": [
+    "cari"
+   ],
+   "kata_terbaik": 41,
+   "galat": "teks hanya 41 kata",
+   "jalur_dicoba": [
+    "http",
+    "playwright-lokal"
+   ]
+  },
+  {
+   "alamat": "https://data.go.id/dataset/dataset/data-jumlah-usaha-jasa-di-dki-jakarta",
+   "judul": "data.go.id",
+   "tingkat": 1,
+   "sumber": [
+    "cari"
+   ],
+   "kata_terbaik": 44,
+   "galat": "teks hanya 44 kata",
+   "jalur_dicoba": [
+    "http",
+    "playwright-lokal"
+   ]
+  },
+  {
+   "alamat": "https://data.go.id/dataset/dataset/data-pendaftar-mahasiswa-baru-terdaftar-lulusan-dan-tenaga-edukatif-dki-jakarta",
+   "judul": "data.go.id",
+   "tingkat": 1,
+   "sumber": [
+    "cari"
+   ],
+   "kata_terbaik": 66,
+   "galat": "teks hanya 66 kata",
+   "jalur_dicoba": [
+    "http",
+    "playwright-lokal"
+   ]
+  },
+  {
+   "alamat": "https://data.go.id/dataset/dataset/data-pertumbuhan-jumlah-usaha-mikro-kecil-dan-menengah",
+   "judul": "data.go.id",
+   "tingkat": 1,
+   "sumber": [
+    "cari"
+   ],
+   "kata_terbaik": 44,
+   "galat": "teks hanya 44 kata",
+   "jalur_dicoba": [
+    "http",
+    "playwright-lokal"
+   ]
+  },
+  {
+   "alamat": "https://data.go.id/dataset/dataset/data-statistik-pendidikan-dki-jakarta",
+   "judul": "data.go.id",
+   "tingkat": 1,
+   "sumber": [
+    "cari"
+   ],
+   "kata_terbaik": 37,
+   "galat": "teks hanya 37 kata",
+   "jalur_dicoba": [
+    "http",
+    "playwright-lokal"
+   ]
+  },
+  {
+   "alamat": "https://data.go.id/dataset/dataset/jumlah-industri-kbli-14-industri-pakaian-jadi-pada-siinas-berdasarkan-kabupaten-kota-di-jawa-ba",
+   "judul": "data.go.id",
+   "tingkat": 1,
+   "sumber": [
+    "cari"
+   ],
+   "kata_terbaik": 23,
+   "galat": "HTTP 404",
+   "jalur_dicoba": [
+    "http",
+    "playwright-lokal"
+   ]
+  },
+  {
+   "alamat": "https://data.go.id/dataset/dataset/jumlah-mahasiswa-perguruan-tinggi-akademik-2023-indonesia",
+   "judul": "data.go.id",
+   "tingkat": 1,
+   "sumber": [
+    "cari"
+   ],
+   "kata_terbaik": 46,
+   "galat": "teks hanya 46 kata",
+   "jalur_dicoba": [
+    "http",
+    "playwright-lokal"
+   ]
+  },
+  {
+   "alamat": "https://data.go.id/dataset/dataset/jumlah-pedagang-menurut-jenis-pasar-dan-jenis-pedagang",
+   "judul": "data.go.id",
+   "tingkat": 1,
+   "sumber": [
+    "cari",
+    "log"
+   ],
+   "kata_terbaik": 55,
+   "galat": "teks hanya 55 kata",
+   "jalur_dicoba": [
+    "http",
+    "playwright-lokal"
+   ]
+  },
+  {
+   "alamat": "https://data.go.id/dataset/dataset/jumlah-pemuda-yang-berhasil-dibina-dinas-pemuda-dan-olahraga-provinsi-dki-jakarta",
+   "judul": "data.go.id",
+   "tingkat": 1,
+   "sumber": [
+    "cari"
+   ],
+   "kata_terbaik": 61,
+   "galat": "teks hanya 61 kata",
+   "jalur_dicoba": [
+    "http",
+    "playwright-lokal"
+   ]
+  },
+  {
+   "alamat": "https://data.go.id/dataset/dataset/jumlah-tenaga-kerja-industri-kbli-14-industri-pakaian-jadi-pada-siinas-berdasarkan-jenis-kelami",
+   "judul": "data.go.id",
+   "tingkat": 1,
+   "sumber": [
+    "cari"
+   ],
+   "kata_terbaik": 23,
+   "galat": "HTTP 404",
+   "jalur_dicoba": [
+    "http",
+    "playwright-lokal"
+   ]
+  },
+  {
+   "alamat": "https://data.go.id/dataset/dataset/jumlah-usaha-mikro-kecil-dan-menengah-menurut-kabupaten-kota-di-sulawesi-selatan",
+   "judul": "data.go.id",
+   "tingkat": 1,
+   "sumber": [
+    "cari"
+   ],
+   "kata_terbaik": 44,
+   "galat": "teks hanya 44 kata",
+   "jalur_dicoba": [
+    "http",
+    "playwright-lokal"
+   ]
+  },
+  {
+   "alamat": "https://data.go.id/dataset/dataset/jumlah-usaha-mikro-kecil-dan-menengah-umkm-binaan-berdasarkan-jenis-usaha-di-jawa-barat",
+   "judul": "data.go.id",
+   "tingkat": 1,
+   "sumber": [
+    "cari",
+    "log"
+   ],
+   "kata_terbaik": 23,
+   "galat": "HTTP 404",
+   "jalur_dicoba": [
+    "http",
+    "playwright-lokal"
+   ]
+  },
+  {
+   "alamat": "https://data.go.id/dataset/dataset/jumlah-usaha-mikro-kecil-dan-menengah-umkm-perempuan-yang-memiliki-nomor-induk-berusaha-nib-di-1",
+   "judul": "data.go.id",
+   "tingkat": 1,
+   "sumber": [
+    "cari"
+   ],
+   "kata_terbaik": 23,
+   "galat": "HTTP 404",
+   "jalur_dicoba": [
+    "http",
+    "playwright-lokal"
+   ]
+  },
+  {
+   "alamat": "https://data.go.id/dataset/dataset/jumlah-usaha-mikro-kecil-menengah-umkm-binaan-berdasarkan-jenis-usaha-di-jawa-barat",
+   "judul": "404",
+   "tingkat": 1,
+   "sumber": [
+    "log"
+   ],
+   "kata_terbaik": 23,
+   "galat": "HTTP 404",
+   "jalur_dicoba": [
+    "http",
+    "playwright-lokal"
+   ]
+  },
+  {
+   "alamat": "https://data.go.id/dataset/dataset/penduduk-usia-kerja",
+   "judul": "data.go.id",
+   "tingkat": 1,
+   "sumber": [
+    "cari"
+   ],
+   "kata_terbaik": 74,
+   "galat": "teks hanya 74 kata",
+   "jalur_dicoba": [
+    "http",
+    "playwright-lokal"
+   ]
+  },
+  {
+   "alamat": "https://data.go.id/dataset/dataset/produksi-dan-nilai-umum-menurut-kabupaten-kota-dan-komoditas-utama-di-provinsi-sulawesi-utara",
+   "judul": "data.go.id",
+   "tingkat": 1,
+   "sumber": [
+    "cari"
+   ],
+   "kata_terbaik": 29,
+   "galat": "teks hanya 29 kata",
+   "jalur_dicoba": [
+    "http",
+    "playwright-lokal"
+   ]
+  },
+  {
+   "alamat": "https://data.go.id/dataset/dataset/produktivitas-tanaman-pangan-tahunan-bps",
+   "judul": "data.go.id",
+   "tingkat": 1,
+   "sumber": [
+    "cari"
+   ],
+   "kata_terbaik": 71,
+   "galat": "teks hanya 71 kata",
+   "jalur_dicoba": [
+    "http",
+    "playwright-lokal"
+   ]
+  },
+  {
+   "alamat": "https://data.kemendikdasmen.go.id/dataset/p/pendidikan-tinggi/jumlah-mahasiswa-perguruan-tinggi-akademik",
+   "judul": "kemendikdasmen.go.id",
+   "tingkat": 1,
+   "sumber": [
+    "cari"
+   ],
+   "kata_terbaik": 56,
+   "galat": "teks hanya 56 kata",
+   "jalur_dicoba": [
+    "http",
+    "playwright-lokal"
+   ]
+  },
+  {
+   "alamat": "https://dev-panelharga.badanpangan.go.id/faq",
+   "judul": "badanpangan.go.id",
+   "tingkat": 1,
+   "sumber": [
+    "cari"
+   ],
+   "kata_terbaik": 0,
+   "galat": "page.goto: net::ERR_NAME_NOT_RESOLVED at https://dev-panelharga.badanpangan.go.id/faq",
+   "jalur_dicoba": [
+    "http",
+    "playwright-lokal"
+   ]
+  },
+  {
+   "alamat": "https://dinkopukm.bantenprov.go.id/Data%20UMKM",
+   "judul": "bantenprov.go.id",
+   "tingkat": 1,
+   "sumber": [
+    "cari"
+   ],
+   "kata_terbaik": 0,
+   "galat": "page.goto: net::ERR_TIMED_OUT at https://dinkopukm.bantenprov.go.id/Data%20UMKM",
+   "jalur_dicoba": [
+    "http",
+    "playwright-lokal"
+   ]
+  },
+  {
+   "alamat": "https://ditjenpkh.pertanian.go.id/storage/master/file/DBAZgfzg_Buku_Statistik_2025_ISSN.pdf",
+   "judul": "pertanian.go.id",
+   "tingkat": 1,
+   "sumber": [
+    "cari"
+   ],
+   "kata_terbaik": 0,
+   "galat": "Invalid PDF structure.",
+   "jalur_dicoba": [
+    "http",
+    "playwright-lokal"
+   ]
+  },
+  {
+   "alamat": "https://ikm.kemenperin.go.id/kemenperin-pacu-diversifikasi-tenun-ikm-fesyen-bidik-pasar-global",
+   "judul": "kemenperin.go.id",
+   "tingkat": 1,
+   "sumber": [
+    "cari"
+   ],
+   "kata_terbaik": 60,
+   "galat": "teks hanya 60 kata",
+   "jalur_dicoba": [
+    "http",
+    "playwright-lokal"
+   ]
+  },
+  {
+   "alamat": "https://jdih.kop.go.id/doc/download/file/1696318847_KemenKopUKM%20Gandeng%20BPS%20Lakukan%20Pendataan%20Lengkap%20Koperasi%20dan%20UMKM%202023.pdf/t/artikel",
+   "judul": "kop.go.id",
+   "tingkat": 1,
+   "sumber": [
+    "cari"
+   ],
+   "kata_terbaik": 0,
+   "galat": "Invalid PDF structure.",
+   "jalur_dicoba": [
+    "http",
+    "playwright-lokal"
+   ]
+  },
+  {
+   "alamat": "https://kemdiktisaintek.go.id/en/library/book/statistik-pendidikan-tinggi-2025",
+   "judul": "kemdiktisaintek.go.id",
+   "tingkat": 1,
+   "sumber": [
+    "cari"
+   ],
+   "kata_terbaik": 72,
+   "galat": "teks hanya 72 kata",
+   "jalur_dicoba": [
+    "http",
+    "playwright-lokal"
+   ]
+  },
+  {
+   "alamat": "https://kubarkab.bps.go.id/statistics-table/2/OTAjMg==/tingkat-pengangguran-terbuka-provinsi-kalimantan-timur-.html",
+   "judul": "bps.go.id",
+   "tingkat": 1,
+   "sumber": [
+    "cari"
+   ],
+   "kata_terbaik": 0,
+   "galat": "page.goto: net::ERR_HTTP_RESPONSE_CODE_FAILURE at https://kubarkab.bps.go.id/statistics-table/2/OTAjMg==/tingkat-pengangguran-terbuka-provinsi-kalimantan-timur-",
+   "jalur_dicoba": [
+    "http",
+    "playwright-lokal"
+   ]
+  },
+  {
+   "alamat": "https://lamansitu.kemendag.go.id/domestic-market/detail/pasar-panorama",
+   "judul": "kemendag.go.id",
+   "tingkat": 1,
+   "sumber": [
+    "cari"
+   ],
+   "kata_terbaik": 49,
+   "galat": "teks hanya 49 kata",
+   "jalur_dicoba": [
+    "http",
+    "playwright-lokal"
+   ]
+  },
+  {
+   "alamat": "https://lamansitu.kemendag.go.id/domestic-market/detail/pasar-sidomakmur",
+   "judul": "kemendag.go.id",
+   "tingkat": 1,
+   "sumber": [
+    "cari"
+   ],
+   "kata_terbaik": 51,
+   "galat": "teks hanya 43 kata",
+   "jalur_dicoba": [
+    "http",
+    "playwright-lokal"
+   ]
+  },
+  {
+   "alamat": "https://ojk.go.id/en/kanal/iknb/financial-technology/default.aspx",
+   "judul": "ojk.go.id",
+   "tingkat": 1,
+   "sumber": [
+    "cari",
+    "log"
+   ],
+   "kata_terbaik": 79,
+   "galat": "teks hanya 79 kata",
+   "jalur_dicoba": [
+    "http",
+    "playwright-lokal"
+   ]
+  },
+  {
+   "alamat": "https://ojk.go.id/en/kanal/iknb/financial-technology/default.aspx?amp",
+   "judul": "ojk.go.id",
+   "tingkat": 1,
+   "sumber": [
+    "cari"
+   ],
+   "kata_terbaik": 73,
+   "galat": "teks hanya 73 kata",
+   "jalur_dicoba": [
+    "http",
+    "playwright-lokal"
+   ]
+  },
+  {
+   "alamat": "https://ojk.go.id/id/berita-dan-kegiatan/publikasi/Documents/Pages/Penyelenggara-IKD-dengan-Status-Tercatat-di-OJK-per-Oktober-2023/DAFTAR%20PENYELENGGARA%20IKD%20OJK%20PER%20OKTOBER%202023.pdf",
+   "judul": "ojk.go.id",
+   "tingkat": 1,
+   "sumber": [
+    "cari"
+   ],
+   "kata_terbaik": 0,
+   "galat": "Invalid PDF structure.",
+   "jalur_dicoba": [
+    "http",
+    "playwright-lokal"
+   ]
+  },
+  {
+   "alamat": "https://ojk.go.id/id/data-dan-statistik/laporan-tahunan/Pages/Laporan-Tahunan-OJK-2025.aspx",
+   "judul": "ojk.go.id",
+   "tingkat": 1,
+   "sumber": [
+    "cari",
+    "log"
+   ],
+   "kata_terbaik": 43,
+   "galat": "teks hanya 41 kata",
+   "jalur_dicoba": [
+    "http",
+    "playwright-lokal"
+   ]
+  },
+  {
+   "alamat": "https://ojk.go.id/id/data-dan-statistik/laporan-triwulanan/Documents/Laporan%20Kinerja%20OJK%20Triwulan%20I%20-%202025.pdf",
+   "judul": "ojk.go.id",
+   "tingkat": 1,
+   "sumber": [
+    "cari",
+    "log"
+   ],
+   "kata_terbaik": 0,
+   "galat": "Invalid PDF structure.",
+   "jalur_dicoba": [
+    "http",
+    "playwright-lokal"
+   ]
+  },
+  {
+   "alamat": "https://ojk.go.id/id/Fungsi-Utama/ITSK/Perizinan-ITSK-Aset-Keuangan-Digital-Aset-Kripto/Pages/Daftar-Penyelenggara-ITSK-Terdaftar-Posisi-14-Januari-2025.aspx",
+   "judul": "ojk.go.id",
+   "tingkat": 1,
+   "sumber": [
+    "cari"
+   ],
+   "kata_terbaik": 34,
+   "galat": "teks hanya 32 kata",
+   "jalur_dicoba": [
+    "http",
+    "playwright-lokal"
+   ]
+  },
+  {
+   "alamat": "https://ojk.go.id/id/kanal/iknb/data-dan-statistik/direktori/fintech/Pages/Direktori-LPBBTI-Agustus-2026.aspx",
+   "judul": "ojk.go.id",
+   "tingkat": 1,
+   "sumber": [
+    "cari",
+    "log"
+   ],
+   "kata_terbaik": 33,
+   "galat": "teks hanya 33 kata",
+   "jalur_dicoba": [
+    "http",
+    "playwright-lokal"
+   ]
+  },
+  {
+   "alamat": "https://ojk.go.id/id/kanal/iknb/data-dan-statistik/fintech/_layouts/15/listform.aspx?PageType=4&ListId=%7B411C3972%2DBD56%2D4E01%2D9C37%2D1970213D0BA4%7D&ID=105&ContentTypeID=0x010041B8A754205FF641989DF44D6719911F",
+   "judul": "ojk.go.id",
+   "tingkat": 1,
+   "sumber": [
+    "cari",
+    "log"
+   ],
+   "kata_terbaik": 61,
+   "galat": "teks hanya 61 kata",
+   "jalur_dicoba": [
+    "http",
+    "playwright-lokal"
+   ]
+  },
+  {
+   "alamat": "https://ojk.go.id/id/kanal/iknb/data-dan-statistik/fintech/default.aspx",
+   "judul": "ojk.go.id",
+   "tingkat": 1,
+   "sumber": [
+    "cari",
+    "log"
+   ],
+   "kata_terbaik": 43,
+   "galat": "teks hanya 43 kata",
+   "jalur_dicoba": [
+    "http",
+    "playwright-lokal"
+   ]
+  },
+  {
+   "alamat": "https://ojk.go.id/id/kanal/iknb/data-dan-statistik/fintech/Pages/Statistik-LPBBTI-Desember-2025.aspx",
+   "judul": "ojk.go.id",
+   "tingkat": 1,
+   "sumber": [
+    "cari",
+    "log"
+   ],
+   "kata_terbaik": 63,
+   "galat": "teks hanya 63 kata",
+   "jalur_dicoba": [
+    "http",
+    "playwright-lokal"
+   ]
+  },
+  {
+   "alamat": "https://ojk.go.id/id/kanal/iknb/data-dan-statistik/fintech/Pages/Statistik-P2P-Lending-Periode-Oktober-2024.aspx",
+   "judul": "ojk.go.id",
+   "tingkat": 1,
+   "sumber": [
+    "cari"
+   ],
+   "kata_terbaik": 71,
+   "galat": "teks hanya 71 kata",
+   "jalur_dicoba": [
+    "http",
+    "playwright-lokal"
+   ]
+  },
+  {
+   "alamat": "https://ojk.go.id/id/kanal/iknb/data-dan-statistik/lembaga-pembiayaan/Pages/Statistik-Lembaga-Pembiayaan-Periode-Desember-2025.aspx",
+   "judul": "ojk.go.id",
+   "tingkat": 1,
+   "sumber": [
+    "cari",
+    "log"
+   ],
+   "kata_terbaik": 30,
+   "galat": "teks hanya 28 kata",
+   "jalur_dicoba": [
+    "http",
+    "playwright-lokal"
+   ]
+  },
+  {
+   "alamat": "https://ojk.go.id/id/kanal/iknb/financial-technology/default.aspx",
+   "judul": "ojk.go.id",
+   "tingkat": 1,
+   "sumber": [
+    "cari",
+    "log"
+   ],
+   "kata_terbaik": 69,
+   "galat": "teks hanya 69 kata",
+   "jalur_dicoba": [
+    "http",
+    "playwright-lokal"
+   ]
+  },
+  {
+   "alamat": "https://ojk.go.id/id/kanal/iknb/financial-technology/default.aspx?amp",
+   "judul": "ojk.go.id",
+   "tingkat": 1,
+   "sumber": [
+    "cari"
+   ],
+   "kata_terbaik": 62,
+   "galat": "teks hanya 62 kata",
+   "jalur_dicoba": [
+    "http",
+    "playwright-lokal"
+   ]
+  },
+  {
+   "alamat": "https://ojk.go.id/id/kanal/iknb/financial-technology/default.aspx?ref=framedaily.id",
+   "judul": "ojk.go.id",
+   "tingkat": 1,
+   "sumber": [
+    "cari"
+   ],
+   "kata_terbaik": 62,
+   "galat": "teks hanya 62 kata",
+   "jalur_dicoba": [
+    "http",
+    "playwright-lokal"
+   ]
+  },
+  {
+   "alamat": "https://ojk.go.id/id/Publikasi/Roadmap-dan-Pedoman/PVML/Documents/ROADMAP%20LPBBTI%20OJK%20Indonesia%20(1).pdf",
+   "judul": "ojk.go.id",
+   "tingkat": 1,
+   "sumber": [
+    "cari"
+   ],
+   "kata_terbaik": 0,
+   "galat": "Invalid PDF structure.",
+   "jalur_dicoba": [
+    "http",
+    "playwright-lokal"
+   ]
+  },
+  {
+   "alamat": "https://ojk.go.id/id/regulasi/Documents/Pages/POJK-40-Tahun-2024-Layanan-Pendanaan-Bersama-Berbasis-Teknologi-Informasi/FAQ%20POJK%2040%20Tahun%202024%20Layanan%20Pendanaan-Bersama-Berbasis-Teknologi-Informasi.pdf",
+   "judul": "",
+   "tingkat": 1,
+   "sumber": [
+    "log"
+   ],
+   "kata_terbaik": 3,
+   "galat": "HTTP 404",
+   "jalur_dicoba": [
+    "http",
+    "playwright-lokal"
+   ]
+  },
+  {
+   "alamat": "https://ojk.go.id/id/regulasi/Documents/Pages/POJK-40-Tahun-2024-Layanan-Pendanaan-Bersama-Berbasis-Teknologi-Informasi/POJK%2040%20Tahun-2024-Layanan-Pendanaan-Bersama-Berbasis-Teknologi-Informasi.pdf",
+   "judul": "",
+   "tingkat": 1,
+   "sumber": [
+    "log"
+   ],
+   "kata_terbaik": 3,
+   "galat": "HTTP 404",
+   "jalur_dicoba": [
+    "http",
+    "playwright-lokal"
+   ]
+  },
+  {
+   "alamat": "https://ojk.go.id/id/regulasi/Documents/Pages/POJK-40-Tahun-2024-Layanan-Pendanaan-Bersama-Berbasis-Teknologi-Informasi/POJK%2040%20Tahun%202024-Layanan-Pendanaan-Bersama-Berbasis-Teknologi-Informasi.pdf",
+   "judul": "",
+   "tingkat": 1,
+   "sumber": [
+    "log"
+   ],
+   "kata_terbaik": 3,
+   "galat": "HTTP 404",
+   "jalur_dicoba": [
+    "http",
+    "playwright-lokal"
+   ]
+  },
+  {
+   "alamat": "https://ojk.go.id/id/regulasi/Documents/Pages/POJK-40-Tahun-2024-Layanan-Pendanaan-Bersama-Berbasis-Teknologi-Informasi/POJK%2040%20Tahun%202024%20Layanan-Pendanaan-Bersama-Berbasis-Teknologi-Informasi.pdf",
+   "judul": "",
+   "tingkat": 1,
+   "sumber": [
+    "log"
+   ],
+   "kata_terbaik": 3,
+   "galat": "HTTP 404",
+   "jalur_dicoba": [
+    "http",
+    "playwright-lokal"
+   ]
+  },
+  {
+   "alamat": "https://ojk.go.id/id/regulasi/Documents/Pages/POJK-40-Tahun-2024-Layanan-Pendanaan-Bersama-Berbasis-Teknologi-Informasi/POJK%2040%20Tahun%202024%20Layanan%20Pendanaan%20Bersama-Berbasis-Teknologi-Informasi.pdf",
+   "judul": "",
+   "tingkat": 1,
+   "sumber": [
+    "log"
+   ],
+   "kata_terbaik": 3,
+   "galat": "HTTP 404",
+   "jalur_dicoba": [
+    "http",
+    "playwright-lokal"
+   ]
+  },
+  {
+   "alamat": "https://ojk.go.id/id/regulasi/Documents/Pages/POJK-40-Tahun-2024-Layanan-Pendanaan-Bersama-Berbasis-Teknologi-Informasi/POJK%2040%20Tahun%202024%20Layanan%20Pendanaan%20Bersama%20Berbasis-Teknologi-Informasi.pdf",
+   "judul": "",
+   "tingkat": 1,
+   "sumber": [
+    "log"
+   ],
+   "kata_terbaik": 3,
+   "galat": "HTTP 404",
+   "jalur_dicoba": [
+    "http",
+    "playwright-lokal"
+   ]
+  },
+  {
+   "alamat": "https://ojk.go.id/id/regulasi/Pages/Layanan-Pendanaan-Bersama-Berbasis-Teknologi-Informasi.aspx",
+   "judul": "ojk.go.id",
+   "tingkat": 1,
+   "sumber": [
+    "cari"
+   ],
+   "kata_terbaik": 42,
+   "galat": "teks hanya 33 kata",
+   "jalur_dicoba": [
+    "http",
+    "playwright-lokal"
+   ]
+  },
+  {
+   "alamat": "https://ojk.go.id/id/regulasi/Pages/POJK-tentang-Layanan-Pinjam-Meminjam-Uang-Berbasis-Teknologi-Informasi.aspx",
+   "judul": "ojk.go.id",
+   "tingkat": 1,
+   "sumber": [
+    "cari",
+    "log"
+   ],
+   "kata_terbaik": 56,
+   "galat": "teks hanya 49 kata",
+   "jalur_dicoba": [
+    "http",
+    "playwright-lokal"
+   ]
+  },
+  {
+   "alamat": "https://opendata.jabarprov.go.id/en/dataset/jumlah-penyerapan-tenaga-kerja-penanaman-modal-dalam-negeri-sektor-industri-tekstil-berdasarkan-kabupatenkota-di-jawa-barat",
+   "judul": "jabarprov.go.id",
+   "tingkat": 1,
+   "sumber": [
+    "cari"
+   ],
+   "kata_terbaik": 36,
+   "galat": "teks hanya 36 kata",
+   "jalur_dicoba": [
+    "http",
+    "playwright-lokal"
+   ]
+  },
+  {
+   "alamat": "https://pasada.sumutprov.go.id/data/1967",
+   "judul": "sumutprov.go.id",
+   "tingkat": 1,
+   "sumber": [
+    "cari"
+   ],
+   "kata_terbaik": 69,
+   "galat": "teks hanya 69 kata",
+   "jalur_dicoba": [
+    "http",
+    "playwright-lokal"
+   ]
+  },
+  {
+   "alamat": "https://penghubung.bantenprov.go.id/umkm-banten",
+   "judul": "bantenprov.go.id",
+   "tingkat": 1,
+   "sumber": [
+    "cari"
+   ],
+   "kata_terbaik": 41,
+   "galat": "page.goto: net::ERR_TIMED_OUT at https://penghubung.bantenprov.go.id/umkm-banten",
+   "jalur_dicoba": [
+    "http",
+    "playwright-lokal"
+   ]
+  },
+  {
+   "alamat": "https://peraturan.go.id/eng/peraturan-ojk-no-40-tahun-2024",
+   "judul": "peraturan.go.id",
+   "tingkat": 1,
+   "sumber": [
+    "cari",
+    "log"
+   ],
+   "kata_terbaik": 72,
+   "galat": "teks hanya 72 kata",
+   "jalur_dicoba": [
+    "http",
+    "playwright-lokal"
+   ]
+  },
+  {
+   "alamat": "https://peraturan.go.id/id/peraturan-ojk-no-40-tahun-2024",
+   "judul": "peraturan.go.id",
+   "tingkat": 1,
+   "sumber": [
+    "cari",
+    "log"
+   ],
+   "kata_terbaik": 72,
+   "galat": "teks hanya 72 kata",
+   "jalur_dicoba": [
+    "http",
+    "playwright-lokal"
+   ]
+  },
+  {
+   "alamat": "https://referensi.data.kemendikdasmen.go.id/pendidikan/dikmen/160000/1/jf/all/s1",
+   "judul": "kemendikdasmen.go.id",
+   "tingkat": 1,
+   "sumber": [
+    "cari"
+   ],
+   "kata_terbaik": 17,
+   "galat": "HTTP 404",
+   "jalur_dicoba": [
+    "http",
+    "playwright-lokal"
+   ]
+  },
+  {
+   "alamat": "https://satudata.jakarta.go.id/open-data/detail?kategori=dataset&page_url=data-statistik-ketenagakerjaan-dki-jakarta",
+   "judul": "jakarta.go.id",
+   "tingkat": 1,
+   "sumber": [
+    "cari",
+    "log"
+   ],
+   "kata_terbaik": 11,
+   "galat": "teks hanya 2 kata",
+   "jalur_dicoba": [
+    "http",
+    "playwright-lokal"
+   ]
+  },
+  {
+   "alamat": "https://satudata.jakarta.go.id/visualisasi/detail?kategori=Sektoral&sub_kategori=UMKM",
+   "judul": "jakarta.go.id",
+   "tingkat": 1,
+   "sumber": [
+    "cari"
+   ],
+   "kata_terbaik": 11,
+   "galat": "teks hanya 5 kata",
+   "jalur_dicoba": [
+    "http",
+    "playwright-lokal"
+   ]
+  },
+  {
+   "alamat": "https://satudata.jogjakota.go.id/dataset/CvgLY6mIPQQUajeG749q_e-hKT3jYYHZl1reXbbrdixLtMfK",
+   "judul": "jogjakota.go.id",
+   "tingkat": 1,
+   "sumber": [
+    "cari"
+   ],
+   "kata_terbaik": 2,
+   "galat": "page.content: Unable to retrieve content because the page is navigating and changing the content.",
+   "jalur_dicoba": [
+    "http",
+    "playwright-lokal"
+   ]
+  },
+  {
+   "alamat": "https://satudata.umkm.go.id/",
+   "judul": "umkm.go.id",
+   "tingkat": 1,
+   "sumber": [
+    "cari"
+   ],
+   "kata_terbaik": 47,
+   "galat": "teks hanya 47 kata",
+   "jalur_dicoba": [
+    "http",
+    "playwright-lokal"
+   ]
+  },
+  {
+   "alamat": "https://se2016.bps.go.id/umkumb/index.php/site/tabelprint?wid=3600000000&tid=21&lang=id",
+   "judul": "bps.go.id",
+   "tingkat": 1,
+   "sumber": [
+    "cari"
+   ],
+   "kata_terbaik": 14,
+   "galat": "teks hanya 14 kata",
+   "jalur_dicoba": [
+    "http",
+    "playwright-lokal"
+   ]
+  },
+  {
+   "alamat": "https://siyanti.jabarprov.go.id/Layanan_industri/data_ib",
+   "judul": "jabarprov.go.id",
+   "tingkat": 1,
+   "sumber": [
+    "cari"
+   ],
+   "kata_terbaik": 38,
+   "galat": "HTTP 404",
+   "jalur_dicoba": [
+    "http",
+    "playwright-lokal"
+   ]
+  },
+  {
+   "alamat": "https://smk.kemendikdasmen.go.id/data-sekolah",
+   "judul": "kemendikdasmen.go.id",
+   "tingkat": 1,
+   "sumber": [
+    "cari"
+   ],
+   "kata_terbaik": 20,
+   "galat": "HTTP 404",
+   "jalur_dicoba": [
+    "http",
+    "playwright-lokal"
+   ]
+  },
+  {
+   "alamat": "https://smk.kemendikdasmen.go.id/statistik-smk",
+   "judul": "kemendikdasmen.go.id",
+   "tingkat": 1,
+   "sumber": [
+    "cari"
+   ],
+   "kata_terbaik": 20,
+   "galat": "HTTP 404",
+   "jalur_dicoba": [
+    "http",
+    "playwright-lokal"
+   ]
+  },
+  {
+   "alamat": "https://sp2kp.kemendag.go.id/",
+   "judul": "kemendag.go.id",
+   "tingkat": 1,
+   "sumber": [
+    "cari"
+   ],
+   "kata_terbaik": 1,
+   "galat": "teks hanya 1 kata",
+   "jalur_dicoba": [
+    "http",
+    "playwright-lokal"
+   ]
+  },
+  {
+   "alamat": "https://stats.pajak.go.id/en/artikel/take-look-how-calculate-fintech-lending-income-tax-now-its-officially-taxable",
+   "judul": "pajak.go.id",
+   "tingkat": 1,
+   "sumber": [
+    "cari"
+   ],
+   "kata_terbaik": 40,
+   "galat": "HTTP 404",
+   "jalur_dicoba": [
+    "http",
+    "playwright-lokal"
+   ]
+  },
+  {
+   "alamat": "https://wantimpres.go.id/id/issue/peraturan-inovasi-teknologi-sektor-keuangan/",
+   "judul": "wantimpres.go.id",
+   "tingkat": 1,
+   "sumber": [
+    "cari"
+   ],
+   "kata_terbaik": 64,
+   "galat": "teks hanya 64 kata",
+   "jalur_dicoba": [
+    "http",
+    "playwright-lokal"
+   ]
+  },
+  {
+   "alamat": "https://www.bi.go.id/id/publikasi/kajian/Documents/Kajian-Model-Bisnis-Multichannel-Financing.pdf",
+   "judul": "bi.go.id",
+   "tingkat": 1,
+   "sumber": [
+    "cari"
+   ],
+   "kata_terbaik": 0,
+   "galat": "Invalid PDF structure.",
+   "jalur_dicoba": [
+    "http",
+    "playwright-lokal"
+   ]
+  },
+  {
+   "alamat": "https://www.bi.go.id/id/publikasi/laporan/lpp/Documents/Laporan-Perekonomian-Provinsi-DKI-Jakarta-Agustus-2026.pdf",
+   "judul": "bi.go.id",
+   "tingkat": 1,
+   "sumber": [
+    "cari"
+   ],
+   "kata_terbaik": 0,
+   "galat": "Invalid PDF structure.",
+   "jalur_dicoba": [
+    "http",
+    "playwright-lokal"
+   ]
+  },
+  {
+   "alamat": "https://www.bi.go.id/id/publikasi/laporan/lpp/Documents/Laporan-Perekonomian-Provinsi-Nusa-Tenggara-Barat-Agustus-2026.pdf",
+   "judul": "bi.go.id",
+   "tingkat": 1,
+   "sumber": [
+    "cari"
+   ],
+   "kata_terbaik": 0,
+   "galat": "Invalid PDF structure.",
+   "jalur_dicoba": [
+    "http",
+    "playwright-lokal"
+   ]
+  },
+  {
+   "alamat": "https://www.bi.go.id/id/publikasi/laporan/lpp/Documents/Laporan-Perekonomian-Provinsi-Sulawesi-Selatan-Mei-2026.pdf",
+   "judul": "bi.go.id",
+   "tingkat": 1,
+   "sumber": [
+    "cari"
+   ],
+   "kata_terbaik": 0,
+   "galat": "Invalid PDF structure.",
+   "jalur_dicoba": [
+    "http",
+    "playwright-lokal"
+   ]
+  },
+  {
+   "alamat": "https://www.bi.go.id/id/publikasi/laporan/lpp/Documents/Laporan%20Perekonomian%20Provinsi%20Jawa%20Barat%20Februari%202025.pdf",
+   "judul": "bi.go.id",
+   "tingkat": 1,
+   "sumber": [
+    "cari"
+   ],
+   "kata_terbaik": 0,
+   "galat": "Invalid PDF structure.",
+   "jalur_dicoba": [
+    "http",
+    "playwright-lokal"
+   ]
+  },
+  {
+   "alamat": "https://www.bi.go.id/id/publikasi/laporan/lpp/Documents/Laporan%20Perekonomian%20Provinsi%20Nusa%20Tenggara%20Timur%20Agustus%202026.pdf",
+   "judul": "bi.go.id",
+   "tingkat": 1,
+   "sumber": [
+    "cari",
+    "log"
+   ],
+   "kata_terbaik": 0,
+   "galat": "Invalid PDF structure.",
+   "jalur_dicoba": [
+    "http",
+    "playwright-lokal"
+   ]
+  },
+  {
+   "alamat": "https://www.bi.go.id/id/publikasi/laporan/lpp/Documents/Laporan%20Perekonomian%20Provinsi%20Sulawesi%20Selatan%20Mei%202023.pdf",
+   "judul": "bi.go.id",
+   "tingkat": 1,
+   "sumber": [
+    "cari"
+   ],
+   "kata_terbaik": 0,
+   "galat": "Invalid PDF structure.",
+   "jalur_dicoba": [
+    "http",
+    "playwright-lokal"
+   ]
+  },
+  {
+   "alamat": "https://www.bi.go.id/id/publikasi/laporan/lpp/Documents/Laporan%20Perekonomian%20Provinsi%20Sulawesi%20Utara%20Agustus%202026.pdf",
+   "judul": "bi.go.id",
+   "tingkat": 1,
+   "sumber": [
+    "cari"
+   ],
+   "kata_terbaik": 0,
+   "galat": "Invalid PDF structure.",
+   "jalur_dicoba": [
+    "http",
+    "playwright-lokal"
+   ]
+  },
+  {
+   "alamat": "https://www.bi.go.id/id/publikasi/laporan/lpp/Documents/Laporan%20Perekonomian%20Provinsi%20Sulawesi%20Utara%20Februari%202022_Draft%20Full%20v0302.pdf",
+   "judul": "bi.go.id",
+   "tingkat": 1,
+   "sumber": [
+    "cari"
+   ],
+   "kata_terbaik": 0,
+   "galat": "Invalid PDF structure.",
+   "jalur_dicoba": [
+    "http",
+    "playwright-lokal"
+   ]
+  },
+  {
+   "alamat": "https://www.jakarta.go.id/storage/files/shares/Laporan%20LPPD/2025/LPPD%20Provinsi%20DKI%20Jakarta%202025.pdf",
+   "judul": "jakarta.go.id",
+   "tingkat": 1,
+   "sumber": [
+    "cari"
+   ],
+   "kata_terbaik": 0,
+   "galat": "Invalid PDF structure.",
+   "jalur_dicoba": [
+    "http",
+    "playwright-lokal"
+   ]
+  },
+  {
+   "alamat": "https://www.ojk.go.id/id/berita-dan-kegiatan/publikasi/Documents/Pages/Mendorong-Penguatan-Sektor-Pertanian-Melalui-Penerbitan-Generic-Model-Skema-Kredit-Pembiayaan-Sektor-Prioritas-Pertanian/Mendorong%20Penguatan%20Sektor%20Pertanian%20Melalui%20Penerbitan%20Generic%20Model.pdf",
+   "judul": "ojk.go.id",
+   "tingkat": 1,
+   "sumber": [
+    "cari",
+    "log"
+   ],
+   "kata_terbaik": 0,
+   "galat": "Invalid PDF structure.",
+   "jalur_dicoba": [
+    "http",
+    "playwright-lokal"
+   ]
+  },
+  {
+   "alamat": "https://www.ojk.go.id/id/berita-dan-kegiatan/siaran-pers/Documents/Pages/OJK-Fokus-Penguatan-Pengawasan-dan-Permasalahan-di-Industri-Pindar/SP%20OJK%20Fokus%20Pengawasan%20dan%20Permasalahan-di-Industri-Pindar.pdf",
+   "judul": "",
+   "tingkat": 1,
+   "sumber": [
+    "log"
+   ],
+   "kata_terbaik": 3,
+   "galat": "HTTP 404",
+   "jalur_dicoba": [
+    "http",
+    "playwright-lokal"
+   ]
+  },
+  {
+   "alamat": "https://www.ojk.go.id/id/Fungsi-Utama/ITSK/Informasi-IAKD/Digital-Financial-Literacy/Documents/3.%20Layanan%20Pinjam%20Meminjam%20Uang%20Berbasis%20Teknologi%20Informasi.pdf",
+   "judul": "ojk.go.id",
+   "tingkat": 1,
+   "sumber": [
+    "cari",
+    "log"
+   ],
+   "kata_terbaik": 0,
+   "galat": "Invalid PDF structure.",
+   "jalur_dicoba": [
+    "http",
+    "playwright-lokal"
+   ]
+  },
+  {
+   "alamat": "https://www.ojk.go.id/id/kanal/iknb/financial-technology/default.aspx",
+   "judul": "Layanan Pendanaan Bersama Berbasis Teknologi Informasi (LPBBTI)",
+   "tingkat": 1,
+   "sumber": [
+    "log"
+   ],
+   "kata_terbaik": 69,
+   "galat": "teks hanya 69 kata",
+   "jalur_dicoba": [
+    "http",
+    "playwright-lokal"
+   ]
+  },
+  {
+   "alamat": "https://www.ojk.go.id/id/Publikasi/Infografis/Documents/Infografis%20Stabilitas%20Sektor%20Keuangan%20Terjaga%20dalam%20Menghadapi%20Prospek%20Perekonomian%20Tahun%202026%20RDKB%20Desember%202025.pdf",
+   "judul": "ojk.go.id",
+   "tingkat": 1,
+   "sumber": [
+    "cari"
+   ],
+   "kata_terbaik": 0,
+   "galat": "Invalid PDF structure.",
+   "jalur_dicoba": [
+    "http",
+    "playwright-lokal"
+   ]
+  },
+  {
+   "alamat": "https://www.ojk.go.id/id/regulasi/Documents/Pages/POJK-27-2024-AKD-AK/POJK%2027%20Tahun%202024%20Penyelenggaraan%20Perdagangan%20Aset%20Keuangan%20Digital%20Termasuk%20Aset%20Kripto%20AKD%20AK.pdf",
+   "judul": "ojk.go.id",
+   "tingkat": 1,
+   "sumber": [
+    "cari"
+   ],
+   "kata_terbaik": 0,
+   "galat": "Invalid PDF structure.",
+   "jalur_dicoba": [
+    "http",
+    "playwright-lokal"
+   ]
+  },
+  {
+   "alamat": "https://www.ojk.go.id/id/regulasi/Documents/Pages/SEOJK-19-SEOJK06-2025-Penyelenggaraan-LPBBTI/SEOJK%2019-SEOJK06-2025%20Penyelenggaraan%20Layanan%20Pendanaan%20Bersama-Berbasis-Teknologi-Informasi.pdf",
+   "judul": "",
+   "tingkat": 1,
+   "sumber": [
+    "log"
+   ],
+   "kata_terbaik": 3,
+   "galat": "HTTP 404",
+   "jalur_dicoba": [
+    "http",
+    "playwright-lokal"
+   ]
+  },
+  {
+   "alamat": "https://www.pajak.go.id/id/artikel/aspek-pajak-transaksi-kripto-dulu-dan-sekarang",
+   "judul": "pajak.go.id",
+   "tingkat": 1,
+   "sumber": [
+    "cari"
+   ],
+   "kata_terbaik": 32,
+   "galat": "HTTP 404",
+   "jalur_dicoba": [
+    "http",
+    "playwright-lokal"
+   ]
+  },
+  {
+   "alamat": "https://www.pajak.go.id/id/artikel/fintech-peer-peer-p2p-lending-dan-potensi-pemajakannya",
+   "judul": "pajak.go.id",
+   "tingkat": 1,
+   "sumber": [
+    "cari"
+   ],
+   "kata_terbaik": 32,
+   "galat": "HTTP 404",
+   "jalur_dicoba": [
+    "http",
+    "playwright-lokal"
+   ]
+  }
+ ]
+}

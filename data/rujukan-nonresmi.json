@@ -1,0 +1,391 @@
+{
+ "keterangan": "Laman non-resmi (media, situs perusahaan, blog) yang pernah dibaca agen. Hanya judul dan alamat; teksnya tidak diarsipkan karena hak cipta.",
+ "jumlah": 77,
+ "rujukan": [
+  {
+   "alamat": "http://pintek.id/",
+   "judul": "http://pintek.id/",
+   "tingkat": 4
+  },
+  {
+   "alamat": "https://afpi.or.id/articles/detail/aturan-ojk-tentang-bisnis-p2p-lending",
+   "judul": "afpi.or.id",
+   "tingkat": 3
+  },
+  {
+   "alamat": "https://afpi.or.id/articles/detail/invoice-financing-apa",
+   "judul": "afpi.or.id",
+   "tingkat": 3
+  },
+  {
+   "alamat": "https://afpi.or.id/members",
+   "judul": "afpi.or.id",
+   "tingkat": 3
+  },
+  {
+   "alamat": "https://amartha.com/",
+   "judul": "https://amartha.com/",
+   "tingkat": 4
+  },
+  {
+   "alamat": "https://amartha.com/individu/modal",
+   "judul": "https://amartha.com/individu/modal",
+   "tingkat": 4
+  },
+  {
+   "alamat": "https://ammana.id/",
+   "judul": "https://ammana.id/",
+   "tingkat": 4
+  },
+  {
+   "alamat": "https://bak.unas.ac.id/berita/pengamat-nilai-pembiayaan-fintech-lending-berpotensi-tumbuh-tinggi-pada-2026/",
+   "judul": "unas.ac.id",
+   "tingkat": 4
+  },
+  {
+   "alamat": "https://batumbu.id/",
+   "judul": "https://batumbu.id/",
+   "tingkat": 4
+  },
+  {
+   "alamat": "https://cek.fintech.id/en",
+   "judul": "fintech.id",
+   "tingkat": 3
+  },
+  {
+   "alamat": "https://cek.fintech.id/id/legal-fintech",
+   "judul": "fintech.id",
+   "tingkat": 3
+  },
+  {
+   "alamat": "https://chatnews.id/perempuan-ntt-tenun-ekonomi-kreatif",
+   "judul": "chatnews.id",
+   "tingkat": 4
+  },
+  {
+   "alamat": "https://cicil.co.id/",
+   "judul": "https://cicil.co.id/",
+   "tingkat": 4
+  },
+  {
+   "alamat": "https://danabijak.com/",
+   "judul": "https://danabijak.com/",
+   "tingkat": 4
+  },
+  {
+   "alamat": "https://data.goodstats.id/statistic/10-provinsi-dengan-umkm-terbanyak-di-indonesia-2025-gPytU",
+   "judul": "https://data.goodstats.id/statistic/10-provinsi-dengan-umkm-terbanyak-di-indonesia-2025-gPytU",
+   "tingkat": 4
+  },
+  {
+   "alamat": "https://databoks.katadata.co.id/demografi/statistik/66f4f34272cf7/jumlah-petani-di-38-provinsi-indonesia-tahun-2023",
+   "judul": "katadata.co.id",
+   "tingkat": 3
+  },
+  {
+   "alamat": "https://databoks.katadata.co.id/en/finance/statistics/69a144013118a/indonesias-online-loan-default-rate-relatively-high-in-december-2025",
+   "judul": "katadata.co.id",
+   "tingkat": 3
+  },
+  {
+   "alamat": "https://feasiflowai.vercel.app/uji/bps.go.id/statistik-pedagang.html",
+   "judul": "",
+   "tingkat": 4
+  },
+  {
+   "alamat": "https://feasiflowai.vercel.app/uji/pasar-pedagang.html",
+   "judul": "",
+   "tingkat": 4
+  },
+  {
+   "alamat": "https://feasiflowai.vercel.app/uji/tidak-ada-laman-ini-404.html",
+   "judul": "",
+   "tingkat": 4
+  },
+  {
+   "alamat": "https://finance.detik.com/moneter/d-8321608/afpi-tantangan-pindar-bukan-soal-tumbuh-cepat-tapi-tumbuh-berkelanjutan",
+   "judul": "detik.com",
+   "tingkat": 3
+  },
+  {
+   "alamat": "https://id.techinasia.com/data-fintech-indonesia-panduan-lengkap",
+   "judul": "techinasia.com",
+   "tingkat": 3
+  },
+  {
+   "alamat": "https://investor.id/finance/339663/langkah-baru-igrowresmi-berganti-nama-jadi-linkaja-modalin-nusantara",
+   "judul": "investor.id",
+   "tingkat": 4
+  },
+  {
+   "alamat": "https://jatengdaily.com/2023/bps-jawa-tengah-rilis-data-hasil-pencacahan-lengkap-sensus-pertanian-2023-tahap-i/",
+   "judul": "jatengdaily.com",
+   "tingkat": 4
+  },
+  {
+   "alamat": "https://katadata.co.id/digital/fintech/678088e294015/ojk-beri-igrow-surat-peringatan-tingkat-risiko-kredit-bermasalah-sejak-2023",
+   "judul": "katadata.co.id",
+   "tingkat": 3
+  },
+  {
+   "alamat": "https://keuangan.kontan.co.id/news/crowde-dapatkan-status-berizin-dari-ojk-untuk-jalankan-bisnis-fintech-lending",
+   "judul": "kontan.co.id",
+   "tingkat": 3
+  },
+  {
+   "alamat": "https://keuangan.kontan.co.id/news/dapat-izin-ojk-fintech-pendanaan-bidik-kerja-sama-dengan-perbankan",
+   "judul": "kontan.co.id",
+   "tingkat": 3
+  },
+  {
+   "alamat": "https://keuangan.kontan.co.id/news/ini-daftar-fintech-lending-terbaru-yang-terdaftar-di-ojk-1",
+   "judul": "kontan.co.id",
+   "tingkat": 3
+  },
+  {
+   "alamat": "https://keuangan.kontan.co.id/news/ini-penyebab-turunnya-porsi-pembiayaan-produktif-fintech-lending",
+   "judul": "kontan.co.id",
+   "tingkat": 3
+  },
+  {
+   "alamat": "https://keuangan.kontan.co.id/news/kredit-macet-fintech-p2p-lending-masih-tinggi-capai-432-per-desember-2025",
+   "judul": "kontan.co.id",
+   "tingkat": 3
+  },
+  {
+   "alamat": "https://keuangan.kontan.co.id/news/ojk-catat-porsi-pembiayaan-produktif-fintech-lending-capai-3338-per-juli-2026",
+   "judul": "kontan.co.id",
+   "tingkat": 3
+  },
+  {
+   "alamat": "https://keuangan.kontan.co.id/news/ojk-telah-bertemu-dengan-fintech-lending-yang-salurkan-pinjaman-di-bidang-pendidikan",
+   "judul": "kontan.co.id",
+   "tingkat": 3
+  },
+  {
+   "alamat": "https://keuangan.kontan.co.id/news/ojk-terbitkan-pojk-nomor-40-tahun-2024-terkait-fintech-lending-ini-tujuannya",
+   "judul": "kontan.co.id",
+   "tingkat": 3
+  },
+  {
+   "alamat": "https://koinp2p.com/",
+   "judul": "https://koinp2p.com/",
+   "tingkat": 4
+  },
+  {
+   "alamat": "https://koinworks.com/",
+   "judul": "https://koinworks.com/",
+   "tingkat": 4
+  },
+  {
+   "alamat": "https://kupang.antaranews.com/berita/79049/ojk-catat-pertumbuhan-pinjaman-berbasis-fintech-di-ntt-rp34-miliar",
+   "judul": "antaranews.com",
+   "tingkat": 3
+  },
+  {
+   "alamat": "https://kupang.antaranews.com/berita/93289/dekranasda-ntt-700-motif-tenun-ikat-terdaftar-jadi-indikasi-geografis",
+   "judul": "antaranews.com",
+   "tingkat": 3
+  },
+  {
+   "alamat": "https://lahansikam.co.id/",
+   "judul": "https://lahansikam.co.id/",
+   "tingkat": 4
+  },
+  {
+   "alamat": "https://lahansikam.co.id/pinjaman",
+   "judul": "https://lahansikam.co.id/pinjaman",
+   "tingkat": 4
+  },
+  {
+   "alamat": "https://modalku.co.id/",
+   "judul": "https://modalku.co.id/",
+   "tingkat": 4
+  },
+  {
+   "alamat": "https://modalku.co.id/modalusaha/invoice-financing",
+   "judul": "https://modalku.co.id/modalusaha/invoice-financing",
+   "tingkat": 4
+  },
+  {
+   "alamat": "https://modalku.co.id/pinjaman-mikro",
+   "judul": "https://modalku.co.id/pinjaman-mikro",
+   "tingkat": 4
+  },
+  {
+   "alamat": "https://modalrakyat.id/",
+   "judul": "https://modalrakyat.id/",
+   "tingkat": 4
+  },
+  {
+   "alamat": "https://money.kompas.com/read/2023/12/04/180000726/sensus-pertanian-2023-jumlah-petani-gurem-naik-jadi-16-89-juta",
+   "judul": "kompas.com",
+   "tingkat": 3
+  },
+  {
+   "alamat": "https://money.kompas.com/read/2026/12/02/091929726/daftar-pinjol-resmi-ojk-desember-2026-cek-sebelum-ajukan-pinjaman",
+   "judul": "kompas.com",
+   "tingkat": 3
+  },
+  {
+   "alamat": "https://nasional.kontan.co.id/news/bps-mencatat-jumlah-pekerja-bertambah-144-juta-orang-pada-agustus-2026",
+   "judul": "kontan.co.id",
+   "tingkat": 3
+  },
+  {
+   "alamat": "https://newssetup.kontan.co.id/news/peminat-pinjol-meningkat-ini-daftar-fintech-resmi-berizin-ojk-per-desember-2026",
+   "judul": "kontan.co.id",
+   "tingkat": 3
+  },
+  {
+   "alamat": "https://p2p.danamas.co.id/",
+   "judul": "",
+   "tingkat": 4
+  },
+  {
+   "alamat": "https://paralegal.id/peraturan/peraturan-otoritas-jasa-keuangan-nomor-40-tahun-2024/",
+   "judul": "paralegal.id",
+   "tingkat": 4
+  },
+  {
+   "alamat": "https://pasal.id/peraturan/pojk/peraturan-ojk-no-40-tahun-2024",
+   "judul": "pasal.id",
+   "tingkat": 4
+  },
+  {
+   "alamat": "https://pinjamango.co.id",
+   "judul": "",
+   "tingkat": 4
+  },
+  {
+   "alamat": "https://pinjammodal.id/",
+   "judul": "",
+   "tingkat": 4
+  },
+  {
+   "alamat": "https://ssek.com/blog/strengthening-indonesias-financial-sector-key-impacts-of-ojk-regulation-no-40-2024-on-it-based-co-funding-services/",
+   "judul": "ssek.com",
+   "tingkat": 4
+  },
+  {
+   "alamat": "https://www.adakami.id/",
+   "judul": "https://www.adakami.id/",
+   "tingkat": 4
+  },
+  {
+   "alamat": "https://www.ahp.id/clientalert/AHPClientUpdate-17March2025.pdf",
+   "judul": "ahp.id",
+   "tingkat": 4
+  },
+  {
+   "alamat": "https://www.akseleran.co.id/",
+   "judul": "https://www.akseleran.co.id/",
+   "tingkat": 4
+  },
+  {
+   "alamat": "https://www.allenandgledhill.com/publication/articles/29924/amends-peer-to-peer-lending-services-framework?ref=blog.mondato.com",
+   "judul": "allenandgledhill.com",
+   "tingkat": 4
+  },
+  {
+   "alamat": "https://www.arma-law.com/news-event/newsflash/ojk-reg-40-2024-was-introduced-to-address-the-rapid-growth-of-digital-lending-and-emphasizes-key-priorities-such-as-financial-inclusion-and-consumer-protection",
+   "judul": "arma-law.com",
+   "tingkat": 4
+  },
+  {
+   "alamat": "https://www.cicil.co.id",
+   "judul": "",
+   "tingkat": 4
+  },
+  {
+   "alamat": "https://www.cicil.co.id/",
+   "judul": "https://www.cicil.co.id/",
+   "tingkat": 4
+  },
+  {
+   "alamat": "https://www.cnbcindonesia.com/market/20240624120201-17-548754/catat-ini-daftar-100-fintech-lending-terdaftar-ojk",
+   "judul": "cnbcindonesia.com",
+   "tingkat": 3
+  },
+  {
+   "alamat": "https://www.cnbcindonesia.com/news/20231204161252-4-494410/lahan-pertanian-makin-sempit-petani-gurem-naik-pesat",
+   "judul": "cnbcindonesia.com",
+   "tingkat": 3
+  },
+  {
+   "alamat": "https://www.danacita.co.id/",
+   "judul": "https://www.danacita.co.id/",
+   "tingkat": 4
+  },
+  {
+   "alamat": "https://www.easycash.id/",
+   "judul": "https://www.easycash.id/",
+   "tingkat": 4
+  },
+  {
+   "alamat": "https://www.edufund.co.id/",
+   "judul": "https://www.edufund.co.id/",
+   "tingkat": 4
+  },
+  {
+   "alamat": "https://www.eria.org/uploads/media/Books/2023-Membangun-UMKM-Indonesia-Timur/7_ch.3-Sumba-Timur-Tenun.pdf",
+   "judul": "eria.org",
+   "tingkat": 4
+  },
+  {
+   "alamat": "https://www.fao.org/fileadmin/templates/ess/ess_test_folder/World_Census_Agriculture/WCA_2020/WCA_2020_new_doc/Reports/IDN_REP1_ENG_2023.pdf",
+   "judul": "fao.org",
+   "tingkat": 4
+  },
+  {
+   "alamat": "https://www.hbtlaw.com/insights/2025-02/ojk-makes-changes-indonesias-peer-peer-lending-sector",
+   "judul": "hbtlaw.com",
+   "tingkat": 4
+  },
+  {
+   "alamat": "https://www.hukumonline.com/berita/a/pinjaman-online-OJK-lt621069c4f3934/",
+   "judul": "hukumonline.com",
+   "tingkat": 4
+  },
+  {
+   "alamat": "https://www.hukumonline.com/berita/a/pojk-40-2024-gantikan-aturan-lama-lpbbti--apa-yang-harus-diketahui-pelaku-usaha-lt67d2895f5a515/",
+   "judul": "hukumonline.com",
+   "tingkat": 4
+  },
+  {
+   "alamat": "https://www.hukumonline.com/pusatdata/detail/lt677d12736246d/peraturan-otoritas-jasa-keuangan-nomor-40-tahun-2024/analysis/",
+   "judul": "hukumonline.com",
+   "tingkat": 4
+  },
+  {
+   "alamat": "https://www.indodanafintech.co.id/",
+   "judul": "",
+   "tingkat": 4
+  },
+  {
+   "alamat": "https://www.inilah.com/gawat-bps-ungkap-jumlah-petani-indonesia-turun-jadi-293-juta-and-berusia-tua",
+   "judul": "",
+   "tingkat": 4
+  },
+  {
+   "alamat": "https://www.kreditpintar.com/",
+   "judul": "https://www.kreditpintar.com/",
+   "tingkat": 4
+  },
+  {
+   "alamat": "https://www.kreditpintar.com/product",
+   "judul": "https://www.kreditpintar.com/product",
+   "tingkat": 4
+  },
+  {
+   "alamat": "https://www.rupiahcepat.co.id/",
+   "judul": "",
+   "tingkat": 4
+  },
+  {
+   "alamat": "https://www.tokomodal.co.id/",
+   "judul": "https://www.tokomodal.co.id/",
+   "tingkat": 4
+  }
+ ]
+}

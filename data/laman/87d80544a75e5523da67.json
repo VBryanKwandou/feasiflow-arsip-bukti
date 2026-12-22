@@ -1,0 +1,17 @@
+{
+ "alamat": "https://data.malangkota.go.id/dataset/data-jumlah-pasar-dan-pedagang-pasar-kota-malang-2025",
+ "judul": "malangkota.go.id",
+ "teks": "Data Jumlah Pasar dan Pedagang Pasar Kota Malang 2025\nDataset ini berisi rincian jumlah pasar rakyat dan jumlah pedagang aktif yang tersebar di wilayah Kota Malang pada tahun 2025. Data mencakup nama pasar, lokasi (kecamatan), serta jumlah unit tempat usaha (kios/los) yang dikelola oleh Dinas Koperasi, Perindustrian, dan Perdagangan Kota Malang.\"\ndata Jumlah Pasar dan Pedagang Pasar Kota... XLSX Dataset ini berisi rincian jumlah pasar rakyat dan jumlah pedagang aktif yang... Explore Preview\nSource | database diskopindag\nAuthor | Bidang Perdagangan Dinas Koperasi Perindustrian dan Perdagangan\nLast Updated | December 17, 2025, 14:39 (+0700)\nCreated | December 17, 2025, 14:37 (+0700)",
+ "diambil": "2026-12-05T12:57:37.000Z",
+ "jalur": "neon",
+ "tingkat": 1,
+ "sha256_teks": "a5ce403225a3c5f39959af7930df4724be82cd430c7b89cbb45556149caa59cb",
+ "kata": 101,
+ "format": "html",
+ "jalur_asal": "http",
+ "sumber_daftar": [
+  "neon",
+  "cari",
+  "log"
+ ]
+}
